@@ -7,7 +7,9 @@ L'app Social Coach scarica quel file (gratis, senza server).
 - `aggiorna_trend.py` legge Google Trends Italia, Hacker News e (se c'è la chiave) YouTube,
   aggiunge i formati scelti a mano in `trend-curati.json` e scrive `docs/trend.json`.
 - Se tutte le fonti online falliscono, il file precedente resta com'è.
-- `.github/workflows/aggiorna.yml` lo lancia ogni giorno alle 05:17 UTC.
+- `.github/workflows/aggiorna.yml` lo lancia quattro volte al giorno (05:17, 11:17, 17:17, 23:17 UTC).
+- `storico.json` ricorda per 14 giorni quanto valeva ogni trend: dal confronto con ieri nasce il ciclo di vita
+  (nuovo oggi, in crescita, in lista da N giorni, in calo), con un consiglio diverso per ogni fase.
 
 ## Da fare una volta
 1. Repo **pubblico** su GitHub, push di questa cartella.

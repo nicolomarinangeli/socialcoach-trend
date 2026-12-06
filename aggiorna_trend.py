@@ -17,7 +17,9 @@ from email.utils import parsedate_to_datetime
 
 QUI = os.path.dirname(os.path.abspath(__file__))
 USCITA = os.path.join(QUI, "docs", "trend.json")
+STORICO = os.path.join(QUI, "storico.json")
 ORA = datetime.now(timezone.utc)
+OGGI = ORA.strftime("%Y-%m-%d")
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto",
         "settembre", "ottobre", "novembre", "dicembre"]
 
@@ -124,6 +126,7 @@ def google_trends():
                 "formula": "argomentoCaldo",
                 "fonte": "Google Trends Italia · oggi" + (" (spia per i social)" if spia else ""),
                 "validoOre": 36,
+                "_chiave": "g:" + titolo.lower(), "_punti": max(traffico, 1),
                 # Le ricerche generiche (tv, cronaca, sport) non c'entrano con un mestiere: le vede chi non ha
                 # una nicchia precisa. Quelle di tecnologia vanno a chi fa app e tech.
                 "nicchie": nicchie,
@@ -161,6 +164,7 @@ def hacker_news():
                 "fonte": "Hacker News · oggi",
                 "nicchie": ["sviluppoApp", "tech"],
                 "validoOre": 36,
+                "_chiave": f"hn:{s['id']}", "_punti": max(s["score"], 1),
             })
     return out
 
@@ -204,6 +208,68 @@ def curati():
     return out
 
 
+# ---- Ciclo di vita: ogni giorno si fotografa quanto vale un trend e lo si confronta con i giorni prima ----
+
+CONSIGLI_FASE = {
+    "nuovo": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno.",
+    "sale": "Sta crescendo rispetto a ieri: è un buon momento per pubblicare.",
+    "picco": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo.",
+    "cala": "Sta calando: salta, a meno che il post sia già pronto.",
+}
+
+
+def carica_storico():
+    try:
+        with open(STORICO, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def fase(storico, chiave, punti):
+    """(codice, stato, etichetta) in base a come è cambiato rispetto all'ultimo giorno registrato."""
+    giorni = storico.setdefault(chiave, {})
+    giorni[OGGI] = punti
+    prima = sorted(d for d in giorni if d < OGGI)
+    if prima:
+        distanza = (datetime.strptime(OGGI, "%Y-%m-%d") - datetime.strptime(prima[-1], "%Y-%m-%d")).days
+        if distanza > 3:           # sparito per un po': conta come nuovo
+            prima = []
+    if not prima:
+        return "nuovo", "inSalita", "Nuovo oggi"
+    n = len(prima) + 1
+    rapporto = punti / max(giorni[prima[-1]], 1)
+    if rapporto >= 1.3:
+        return "sale", "inSalita", "In crescita rispetto a ieri"
+    if rapporto <= 0.75:
+        return "cala", "inCalo", "In calo rispetto a ieri"
+    return "picco", "alPicco", f"In lista da {n} giorni"
+
+
+def applica_ciclo(trend):
+    storico = carica_storico()
+    visti = {}
+    for t in trend:
+        chiave, punti = t.pop("_chiave", None), t.pop("_punti", None)
+        if not chiave:
+            continue
+        if chiave not in visti:
+            visti[chiave] = fase(storico, chiave, punti)
+        codice, stato, etichetta = visti[chiave]
+        t["stato"], t["ciclo"] = stato, etichetta
+        t["consiglio"] = CONSIGLI_FASE[codice] + " " + t["consiglio"]
+    # tengo 14 giorni e dimentico chi non si vede da due settimane
+    limite = (ORA.replace(hour=0, minute=0, second=0, microsecond=0)).timestamp() - 14 * 86400
+    for chiave in list(storico):
+        storico[chiave] = {d: v for d, v in storico[chiave].items()
+                           if datetime.strptime(d, "%Y-%m-%d").replace(tzinfo=timezone.utc).timestamp() >= limite}
+        if not storico[chiave]:
+            del storico[chiave]
+    with open(STORICO, "w", encoding="utf-8") as f:
+        json.dump(storico, f, ensure_ascii=False, sort_keys=True, indent=0)
+        f.write("\n")
+
+
 def main():
     online, ok = [], 0
     for nome, f in (("Google Trends", google_trends), ("Hacker News", hacker_news), ("YouTube", youtube)):
@@ -217,6 +283,7 @@ def main():
     if ok == 0:
         print("Nessuna fonte online ha risposto: lascio il file com'è.", file=sys.stderr)
         sys.exit(0)
+    applica_ciclo(online)
     tutti = online + curati()
     with open(USCITA, "w", encoding="utf-8") as f:
         json.dump({"generato": iso(ORA), "trend": tutti}, f, ensure_ascii=False, indent=1)

@@ -1,148 +1,12 @@
 {
- "generato": "2026-12-06T15:08:06Z",
+ "generato": "2026-12-06T15:10:59Z",
  "trend": [
   {
-   "titolo": "Disney",
-   "piattaforma": "x",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su Fortune.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "musica",
-    "creativo"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Disney",
-   "piattaforma": "threads",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su Fortune.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "musica",
-    "creativo"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Disney",
-   "piattaforma": "tiktok",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Fortune.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "musica",
-    "creativo"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Disney",
-   "piattaforma": "instagram",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Fortune.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "musica",
-    "creativo"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Calendario F1 2027",
-   "piattaforma": "x",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 100 ricerche). Se ne parla su Sky Sport.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "sviluppoApp",
-    "tech",
-    "musica",
-    "creativo"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Calendario F1 2027",
-   "piattaforma": "threads",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 100 ricerche). Se ne parla su Sky Sport.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "sviluppoApp",
-    "tech",
-    "musica",
-    "creativo"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Calendario F1 2027",
-   "piattaforma": "tiktok",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 100 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Sky Sport.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "sviluppoApp",
-    "tech",
-    "musica",
-    "creativo"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Calendario F1 2027",
-   "piattaforma": "instagram",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 100 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Sky Sport.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "sviluppoApp",
-    "tech",
-    "musica",
-    "creativo"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
    "titolo": "F1",
    "piattaforma": "x",
    "stato": "inSalita",
    "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 50000 ricerche). Se ne parla su La Gazzetta dello Sport.",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 20000 ricerche). Se ne parla su La Gazzetta dello Sport.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
@@ -157,7 +21,7 @@
    "piattaforma": "threads",
    "stato": "inSalita",
    "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 50000 ricerche). Se ne parla su La Gazzetta dello Sport.",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 20000 ricerche). Se ne parla su La Gazzetta dello Sport.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
@@ -172,7 +36,7 @@
    "piattaforma": "tiktok",
    "stato": "inSalita",
    "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 50000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su La Gazzetta dello Sport.",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 20000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su La Gazzetta dello Sport.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
@@ -187,7 +51,7 @@
    "piattaforma": "instagram",
    "stato": "inSalita",
    "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 50000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su La Gazzetta dello Sport.",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 20000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su La Gazzetta dello Sport.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
@@ -262,7 +126,7 @@
    "piattaforma": "x",
    "stato": "inSalita",
    "aggiornato": "2026-12-05T17:22:31Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (1170 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Joint statement from Anthropic and OpenAI on recent advances in cryptography» (tradotto in automatico).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (1172 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Joint statement from Anthropic and OpenAI on recent advances in cryptography» (tradotto in automatico).",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
@@ -279,7 +143,7 @@
    "piattaforma": "threads",
    "stato": "inSalita",
    "aggiornato": "2026-12-05T17:22:31Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (1170 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Joint statement from Anthropic and OpenAI on recent advances in cryptography» (tradotto in automatico).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (1172 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Joint statement from Anthropic and OpenAI on recent advances in cryptography» (tradotto in automatico).",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",

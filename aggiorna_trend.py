@@ -103,7 +103,7 @@ def google_trends():
             data = parsedate_to_datetime(it.findtext("pubDate"))
         except Exception:
             pass
-        voci.append((traffico, titolo, fonte, data, nicchie_per(titolo + " " + notizie)))
+        voci.append((traffico, titolo, fonte, data, nicchie_per(titolo)))
     voci.sort(reverse=True)
     out = []
     # Fino a 6 argomenti con una nicchia riconosciuta e 2 generici, i più cercati di ciascun gruppo.

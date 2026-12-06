@@ -65,8 +65,6 @@ def maiuscola(s):
 TEMI = [
     (["sviluppoApp", "tech"], r"app|iphone|ios|android|apple|google|openai|chatgpt|claude|anthropic|\bai\b|intelligenza artificiale|"
         r"microsoft|\bmeta\b|tesla|nvidia|samsung|software|chip|programm\w*|cyber\w*|hacker|starlink|robot|smartphone|algoritm\w*"),
-    (["fitness"], r"calcio|serie a|champions|gol|partita|allenator\w*|campionato|tennis|\bf1\b|formula 1|gp|motogp|basket|"
-        r"volley|olimpiad\w*|atlet\w*|maratona|palestra|sport|nba|juventus|inter|milan|napoli|lazio|roma|atalanta"),
     (["musica", "creativo"], r"concert\w*|album|canzon\w*|cantant\w*|tour|sanremo|festival|band|brano|singolo|spettacol\w*|"
         r"film|serie tv|attor\w*|attric\w*|tv|programma|conduttric\w*|conduttor\w*|netflix|teatro|X Factor|amici|rai"),
     (["finanza", "professionista"], r"borsa|bitcoin|cripto\w*|inflazione|\bbce\b|tassi|mutuo|banca|azioni|inps|tasse|fisco|"
@@ -122,7 +120,7 @@ def google_trends():
                                + (" Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso." if spia else "")
                                + (f" Se ne parla su {fonte}." if fonte else ""),
                 "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema "
-                             "attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+                             "attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
                 "formula": "argomentoCaldo",
                 "fonte": "Google Trends Italia · oggi" + (" (spia per i social)" if spia else ""),
                 "validoOre": 36,
@@ -134,32 +132,72 @@ def google_trends():
     return out
 
 
+# Hacker News: una storia entra solo se parla di qualcosa che tocca davvero chi sviluppa app o lavora nella tecnologia.
+# Ogni tema porta la frase che spiega PERCHÉ interessa a chi sviluppa: l'app la usa nei post, senza segnaposto.
+HN_TEMI = [
+    (r"\bai\b|llms?|gpt|chatgpt|openai|claude|anthropic|gemini|copilot|language models?|machine learning|agents?",
+     "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta"),
+    (r"apple|ios|iphone|ipad|xcode|swift\w*|app store|android|kotlin|google play|mobile|testflight|\bapps?\b",
+     "cambia gli strumenti o le regole delle piattaforme su cui si pubblicano le app"),
+    (r"privacy|security|vulnerabilit\w*|breach|encrypt\w*|cryptograph\w*|passkeys?|tracking|gdpr",
+     "tocca i dati degli utenti delle app e cosa si può chiedere o conservare"),
+    (r"api|sdk|open.?source|github|rust|python|javascript|typescript|database|sqlite|framework|compiler|programming|"
+     r"developers?|coding|software|\bgit\b",
+     "è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app"),
+    (r"startups?|indie|saas|pricing|subscriptions?|solo founder|side project|revenue",
+     "tocca come si lancia e si guadagna con un prodotto digitale, anche da soli"),
+    (r"\bui\b|\bux\b|accessib\w*|design system",
+     "tocca come le persone usano le interfacce delle app"),
+]
+
+
+def taglia_titolo(t, n=90):
+    if len(t) <= n:
+        return t
+    return t[:n].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+
+
+def legame_hn(titolo):
+    t = titolo.lower()
+    for rx, frase in HN_TEMI:
+        if re.search(r"\b(?:" + rx + r")\b", t):
+            return frase
+    return None
+
+
 def hacker_news():
-    ids = json.loads(scarica("https://hacker-news.firebaseio.com/v0/topstories.json"))[:15]
+    ids = json.loads(scarica("https://hacker-news.firebaseio.com/v0/topstories.json"))[:40]
     storie = []
     for i in ids:
         try:
             s = json.loads(scarica(f"https://hacker-news.firebaseio.com/v0/item/{i}.json", timeout=10))
         except Exception:
             continue
-        if s and s.get("type") == "story" and s.get("score", 0) >= 150 and not DELICATI.search(s.get("title", "")):
+        if not s or s.get("type") != "story" or s.get("score", 0) < 120 or DELICATI.search(s.get("title", "")):
+            continue
+        legame = legame_hn(s.get("title", ""))
+        if legame:  # senza un legame vero con chi sviluppa, la storia non si mostra
+            s["_legame"] = legame
             storie.append(s)
     storie.sort(key=lambda s: s["score"], reverse=True)
     out = []
     for s in storie[:3]:
         data = datetime.fromtimestamp(s.get("time", ORA.timestamp()), timezone.utc)
         it = traduci(s["title"][:200])
+        legame = s["_legame"]
         for p in ("x", "threads"):
             out.append({
-                "titolo": (it or s["title"])[:90],
+                "titolo": taglia_titolo(it or s["title"]),
                 **({} if it else {"lingua": "en"}),
                 "piattaforma": p,
                 "stato": "alPicco" if s["score"] >= 500 else "inSalita",
                 "aggiornato": iso(data),
-                "descrizione": f"Una delle discussioni più votate oggi su Hacker News ({s['score']} punti)."
+                "descrizione": f"Una delle discussioni più votate oggi su Hacker News ({s['score']} punti), il sito dove si ritrovano "
+                               f"gli sviluppatori. Perché c'entra con chi sviluppa app: {legame}."
                                + (f" Titolo originale: «{s['title'][:120]}» (tradotto in automatico)." if it else " Il titolo è in inglese."),
-                "consiglio": "Non ripetere la notizia: scrivi cosa cambia per chi sviluppa o usa questi strumenti, "
-                             "con un'esperienza tua.",
+                "consiglio": "Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, "
+                             "un problema che hai avuto).",
+                "legame": legame,
                 "formula": "argomentoCaldo",
                 "fonte": "Hacker News · oggi",
                 "nicchie": ["sviluppoApp", "tech"],

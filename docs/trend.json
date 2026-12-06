@@ -1,63 +1,7 @@
 {
- "generato": "2026-12-06T14:49:38Z",
+ "generato": "2026-12-06T14:53:12Z",
  "trend": [
   {
-   "titolo": "Athletic Club - Real Madrid",
-   "piattaforma": "x",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su DAZN.",
-   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ]
-  },
-  {
-   "titolo": "Athletic Club - Real Madrid",
-   "piattaforma": "threads",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su DAZN.",
-   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ]
-  },
-  {
-   "titolo": "Athletic Club - Real Madrid",
-   "piattaforma": "tiktok",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su DAZN.",
-   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ]
-  },
-  {
-   "titolo": "Athletic Club - Real Madrid",
-   "piattaforma": "instagram",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su DAZN.",
-   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ]
-  },
-  {
    "titolo": "Pinguini Tattici Nucleari",
    "piattaforma": "x",
    "stato": "inSalita",
@@ -68,7 +12,8 @@
    "fonte": "Google Trends Italia · oggi",
    "validoOre": 36,
    "nicchie": [
-    "generica"
+    "musica",
+    "creativo"
    ]
   },
   {
@@ -82,7 +27,8 @@
    "fonte": "Google Trends Italia · oggi",
    "validoOre": 36,
    "nicchie": [
-    "generica"
+    "musica",
+    "creativo"
    ]
   },
   {
@@ -96,7 +42,8 @@
    "fonte": "Google Trends Italia · oggi (spia per i social)",
    "validoOre": 36,
    "nicchie": [
-    "generica"
+    "musica",
+    "creativo"
    ]
   },
   {
@@ -105,6 +52,343 @@
    "stato": "inSalita",
    "aggiornato": "2026-12-06T14:30:00Z",
    "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 1000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su L'Eco di Bergamo.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "musica",
+    "creativo"
+   ]
+  },
+  {
+   "titolo": "Atalanta Bergamasca Calcio",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Se ne parla su Quotidiano Di Puglia.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Atalanta Bergamasca Calcio",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Se ne parla su Quotidiano Di Puglia.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Atalanta Bergamasca Calcio",
+   "piattaforma": "tiktok",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Quotidiano Di Puglia.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Atalanta Bergamasca Calcio",
+   "piattaforma": "instagram",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Quotidiano Di Puglia.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Noslin",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su la Repubblica.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Noslin",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su la Repubblica.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Noslin",
+   "piattaforma": "tiktok",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su la Repubblica.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Noslin",
+   "piattaforma": "instagram",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su la Repubblica.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Lambiase",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su La Gazzetta dello Sport.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Lambiase",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su La Gazzetta dello Sport.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Lambiase",
+   "piattaforma": "tiktok",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su La Gazzetta dello Sport.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Lambiase",
+   "piattaforma": "instagram",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su La Gazzetta dello Sport.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Krstovic",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su Il Messaggero.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Krstovic",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su Il Messaggero.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Krstovic",
+   "piattaforma": "tiktok",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Il Messaggero.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Krstovic",
+   "piattaforma": "instagram",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Il Messaggero.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Kelly Piquet",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su ELLE.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Kelly Piquet",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su ELLE.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Kelly Piquet",
+   "piattaforma": "tiktok",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su ELLE.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Kelly Piquet",
+   "piattaforma": "instagram",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su ELLE.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "fitness"
+   ]
+  },
+  {
+   "titolo": "Cantù - Varese",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche).",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ]
+  },
+  {
+   "titolo": "Cantù - Varese",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche).",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ]
+  },
+  {
+   "titolo": "Cantù - Varese",
+   "piattaforma": "tiktok",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ]
+  },
+  {
+   "titolo": "Cantù - Varese",
+   "piattaforma": "instagram",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso.",
    "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
@@ -148,7 +432,7 @@
    "piattaforma": "x",
    "stato": "inSalita",
    "aggiornato": "2026-12-06T00:06:28Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (419 punti). Titolo originale: «The bitter lesson for agent memory» (tradotto in automatico).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (421 punti). Titolo originale: «The bitter lesson for agent memory» (tradotto in automatico).",
    "consiglio": "Non ripetere la notizia: scrivi cosa cambia per chi sviluppa o usa questi strumenti, con un'esperienza tua.",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
@@ -163,7 +447,7 @@
    "piattaforma": "threads",
    "stato": "inSalita",
    "aggiornato": "2026-12-06T00:06:28Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (419 punti). Titolo originale: «The bitter lesson for agent memory» (tradotto in automatico).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (421 punti). Titolo originale: «The bitter lesson for agent memory» (tradotto in automatico).",
    "consiglio": "Non ripetere la notizia: scrivi cosa cambia per chi sviluppa o usa questi strumenti, con un'esperienza tua.",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
@@ -178,7 +462,7 @@
    "piattaforma": "x",
    "stato": "inSalita",
    "aggiornato": "2026-12-05T21:31:51Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (382 punti). Titolo originale: «OpenBridge, a modern standard for industrial UIs» (tradotto in automatico).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (385 punti). Titolo originale: «OpenBridge, a modern standard for industrial UIs» (tradotto in automatico).",
    "consiglio": "Non ripetere la notizia: scrivi cosa cambia per chi sviluppa o usa questi strumenti, con un'esperienza tua.",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
@@ -193,7 +477,7 @@
    "piattaforma": "threads",
    "stato": "inSalita",
    "aggiornato": "2026-12-05T21:31:51Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (382 punti). Titolo originale: «OpenBridge, a modern standard for industrial UIs» (tradotto in automatico).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (385 punti). Titolo originale: «OpenBridge, a modern standard for industrial UIs» (tradotto in automatico).",
    "consiglio": "Non ripetere la notizia: scrivi cosa cambia per chi sviluppa o usa questi strumenti, con un'esperienza tua.",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
@@ -207,8 +491,8 @@
    "titolo": "Come aprono i video più visti oggi su YouTube",
    "piattaforma": "youtube",
    "stato": "alPicco",
-   "aggiornato": "2026-12-06T14:49:38Z",
-   "descrizione": "Tra i più visti in Italia adesso: «Shiva - Acqua Santa (Official video)» (692.001 visualizzazioni); «Ho unito TUTTI gli INDIZI: ecco come andrà DAVVERO AVENGERS » (316.030 visualizzazioni); «GTA 6 Without Breaking Any Laws!» (22.409.975 visualizzazioni).",
+   "aggiornato": "2026-12-06T14:53:12Z",
+   "descrizione": "Tra i più visti in Italia adesso: «Shiva - Acqua Santa (Official video)» (693.170 visualizzazioni); «Ho unito TUTTI gli INDIZI: ecco come andrà DAVVERO AVENGERS » (316.241 visualizzazioni); «GTA 6 Without Breaking Any Laws!» (22.411.520 visualizzazioni).",
    "consiglio": "Guarda i primi 10 secondi di questi video: com'è fatto il gancio? Copia la struttura, non il contenuto.",
    "formula": "consiglio",
    "fonte": "YouTube Italia · oggi",

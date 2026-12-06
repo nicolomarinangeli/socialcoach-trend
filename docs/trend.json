@@ -1,0 +1,227 @@
+{
+ "generato": "2026-12-06T14:15:14Z",
+ "trend": [
+  {
+   "titolo": "Mara Venier",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T13:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su La Gazzetta dello Sport.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36
+  },
+  {
+   "titolo": "Mara Venier",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T13:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su La Gazzetta dello Sport.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36
+  },
+  {
+   "titolo": "Simona Ventura",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:00:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su Quotidiano Nazionale.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36
+  },
+  {
+   "titolo": "Simona Ventura",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:00:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su Quotidiano Nazionale.",
+   "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36
+  },
+  {
+   "titolo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "piattaforma": "x",
+   "stato": "alPicco",
+   "aggiornato": "2026-12-05T17:22:31Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (1161 punti, in inglese).",
+   "consiglio": "Non ripetere la notizia: scrivi cosa cambia per chi sviluppa o usa questi strumenti, con un'esperienza tua.",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36
+  },
+  {
+   "titolo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "piattaforma": "threads",
+   "stato": "alPicco",
+   "aggiornato": "2026-12-05T17:22:31Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (1161 punti, in inglese).",
+   "consiglio": "Non ripetere la notizia: scrivi cosa cambia per chi sviluppa o usa questi strumenti, con un'esperienza tua.",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36
+  },
+  {
+   "titolo": "The bitter lesson for agent memory",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T00:06:28Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (408 punti, in inglese).",
+   "consiglio": "Non ripetere la notizia: scrivi cosa cambia per chi sviluppa o usa questi strumenti, con un'esperienza tua.",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36
+  },
+  {
+   "titolo": "The bitter lesson for agent memory",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T00:06:28Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (408 punti, in inglese).",
+   "consiglio": "Non ripetere la notizia: scrivi cosa cambia per chi sviluppa o usa questi strumenti, con un'esperienza tua.",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36
+  },
+  {
+   "titolo": "OpenBridge, a modern standard for industrial UIs",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-05T21:31:51Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (375 punti, in inglese).",
+   "consiglio": "Non ripetere la notizia: scrivi cosa cambia per chi sviluppa o usa questi strumenti, con un'esperienza tua.",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36
+  },
+  {
+   "titolo": "OpenBridge, a modern standard for industrial UIs",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-05T21:31:51Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (375 punti, in inglese).",
+   "consiglio": "Non ripetere la notizia: scrivi cosa cambia per chi sviluppa o usa questi strumenti, con un'esperienza tua.",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36
+  },
+  {
+   "titolo": "«Cosa non ti dicono di…»",
+   "piattaforma": "tiktok",
+   "stato": "stabile",
+   "descrizione": "Formato che funziona da tempo: video che smonta un luogo comune del proprio settore.",
+   "consiglio": "Parti dall'errore più comune che vedi nella tua nicchia e dillo nei primi 2 secondi.",
+   "formula": "cosaNonTiDicono",
+   "aggiornato": "2026-12-06T00:00:00Z",
+   "fonte": "Scelto a mano il 6 dicembre",
+   "validoOre": 336
+  },
+  {
+   "titolo": "Carosello «prima / dopo»",
+   "piattaforma": "instagram",
+   "stato": "stabile",
+   "descrizione": "Formato che funziona da tempo: 3-4 slide con un cambiamento concreto e misurabile.",
+   "consiglio": "Chiudi con una slide che dice cosa fare domani.",
+   "formula": "primaDopo",
+   "aggiornato": "2026-12-06T00:00:00Z",
+   "fonte": "Scelto a mano il 6 dicembre",
+   "validoOre": 336
+  },
+  {
+   "titolo": "«Ho provato per 30 giorni»",
+   "piattaforma": "tiktok",
+   "stato": "stabile",
+   "descrizione": "Formato che funziona da tempo: un diario a puntate: un numero reale a ogni giorno chiave.",
+   "consiglio": "Annuncia il giorno 1 oggi: chi segue torna per le puntate.",
+   "formula": "sfida30",
+   "aggiornato": "2026-12-06T00:00:00Z",
+   "fonte": "Scelto a mano il 6 dicembre",
+   "validoOre": 336
+  },
+  {
+   "titolo": "Dietro le quinte in 15 secondi",
+   "piattaforma": "instagram",
+   "stato": "stabile",
+   "descrizione": "Formato che funziona da tempo: un pezzo di lavoro mostrato com'è, senza filtri, con una frase a voce.",
+   "consiglio": "Fai vedere la parte che di solito non si vede.",
+   "formula": "dietroLeQuinte",
+   "aggiornato": "2026-12-06T00:00:00Z",
+   "fonte": "Scelto a mano il 6 dicembre",
+   "validoOre": 336
+  },
+  {
+   "titolo": "Storia vera in poche righe",
+   "piattaforma": "instagram",
+   "stato": "stabile",
+   "descrizione": "Formato che funziona da tempo: un momento in cui hai imparato qualcosa, raccontato in prima persona.",
+   "consiglio": "Scrivi cosa è successo, cosa hai fatto e cosa è cambiato.",
+   "formula": "storiaVera",
+   "aggiornato": "2026-12-06T00:00:00Z",
+   "fonte": "Scelto a mano il 6 dicembre",
+   "validoOre": 336
+  },
+  {
+   "titolo": "Domanda del giorno",
+   "piattaforma": "instagram",
+   "stato": "stabile",
+   "descrizione": "Formato che funziona da tempo: una domanda sola, che invita a rispondere nei commenti.",
+   "consiglio": "Rispondi ai primi commenti entro un'ora.",
+   "formula": "domanda",
+   "aggiornato": "2026-12-06T00:00:00Z",
+   "fonte": "Scelto a mano il 6 dicembre",
+   "validoOre": 336
+  },
+  {
+   "titolo": "Short «3 errori che tutti fanno»",
+   "piattaforma": "youtube",
+   "stato": "stabile",
+   "descrizione": "Formato che funziona da tempo: Short sotto il minuto: tre errori comuni, uno ogni 15 secondi.",
+   "consiglio": "Metti la parola chiave nel titolo e l'errore più grosso nei primi 2 secondi.",
+   "formula": "cosaNonTiDicono",
+   "aggiornato": "2026-12-06T00:00:00Z",
+   "fonte": "Scelto a mano il 6 dicembre",
+   "validoOre": 336
+  },
+  {
+   "titolo": "Short «prima / dopo»",
+   "piattaforma": "youtube",
+   "stato": "stabile",
+   "descrizione": "Formato che funziona da tempo: un cambiamento mostrato in pochi secondi, con una frase di spiegazione.",
+   "consiglio": "Il «dopo» va visto già nei primi 3 secondi, poi si torna al «prima».",
+   "formula": "primaDopo",
+   "aggiornato": "2026-12-06T00:00:00Z",
+   "fonte": "Scelto a mano il 6 dicembre",
+   "validoOre": 336
+  }
+ ]
+}

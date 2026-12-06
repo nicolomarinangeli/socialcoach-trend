@@ -1,0 +1,38 @@
+name: Aggiorna trend
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # ogni giorno alle 05:17 UTC (06:17 / 07:17 in Italia)
+  workflow_dispatch:        # si può lanciare anche a mano dalla scheda Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aggiorna-trend
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Raccogli i trend
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}   # facoltativa
+        run: python3 aggiorna_trend.py
+      - name: Pubblica se è cambiato qualcosa
+        run: |
+          if git diff --quiet -- docs/trend.json; then
+            echo "Nessuna differenza."
+          else
+            git config user.name "trend-bot"
+            git config user.email "trend-bot@users.noreply.github.com"
+            git add docs/trend.json
+            git commit -m "Trend aggiornati $(date -u +%F)"
+            git push
+          fi

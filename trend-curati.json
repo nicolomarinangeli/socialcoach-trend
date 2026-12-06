@@ -1,0 +1,82 @@
+[
+ {
+  "titolo": "«Cosa non ti dicono di…»",
+  "piattaforma": "tiktok",
+  "stato": "stabile",
+  "verificato": "2026-12-06",
+  "validoGiorni": 14,
+  "descrizione": "Formato che funziona da tempo: video che smonta un luogo comune del proprio settore.",
+  "consiglio": "Parti dall'errore più comune che vedi nella tua nicchia e dillo nei primi 2 secondi.",
+  "formula": "cosaNonTiDicono"
+ },
+ {
+  "titolo": "Carosello «prima / dopo»",
+  "piattaforma": "instagram",
+  "stato": "stabile",
+  "verificato": "2026-12-06",
+  "validoGiorni": 14,
+  "descrizione": "Formato che funziona da tempo: 3-4 slide con un cambiamento concreto e misurabile.",
+  "consiglio": "Chiudi con una slide che dice cosa fare domani.",
+  "formula": "primaDopo"
+ },
+ {
+  "titolo": "«Ho provato per 30 giorni»",
+  "piattaforma": "tiktok",
+  "stato": "stabile",
+  "verificato": "2026-12-06",
+  "validoGiorni": 14,
+  "descrizione": "Formato che funziona da tempo: un diario a puntate: un numero reale a ogni giorno chiave.",
+  "consiglio": "Annuncia il giorno 1 oggi: chi segue torna per le puntate.",
+  "formula": "sfida30"
+ },
+ {
+  "titolo": "Dietro le quinte in 15 secondi",
+  "piattaforma": "instagram",
+  "stato": "stabile",
+  "verificato": "2026-12-06",
+  "validoGiorni": 14,
+  "descrizione": "Formato che funziona da tempo: un pezzo di lavoro mostrato com'è, senza filtri, con una frase a voce.",
+  "consiglio": "Fai vedere la parte che di solito non si vede.",
+  "formula": "dietroLeQuinte"
+ },
+ {
+  "titolo": "Storia vera in poche righe",
+  "piattaforma": "instagram",
+  "stato": "stabile",
+  "verificato": "2026-12-06",
+  "validoGiorni": 14,
+  "descrizione": "Formato che funziona da tempo: un momento in cui hai imparato qualcosa, raccontato in prima persona.",
+  "consiglio": "Scrivi cosa è successo, cosa hai fatto e cosa è cambiato.",
+  "formula": "storiaVera"
+ },
+ {
+  "titolo": "Domanda del giorno",
+  "piattaforma": "instagram",
+  "stato": "stabile",
+  "verificato": "2026-12-06",
+  "validoGiorni": 14,
+  "descrizione": "Formato che funziona da tempo: una domanda sola, che invita a rispondere nei commenti.",
+  "consiglio": "Rispondi ai primi commenti entro un'ora.",
+  "formula": "domanda"
+ },
+ {
+  "titolo": "Short «3 errori che tutti fanno»",
+  "piattaforma": "youtube",
+  "stato": "stabile",
+  "verificato": "2026-12-06",
+  "validoGiorni": 14,
+  "descrizione": "Formato che funziona da tempo: Short sotto il minuto: tre errori comuni, uno ogni 15 secondi.",
+  "consiglio": "Metti la parola chiave nel titolo e l'errore più grosso nei primi 2 secondi.",
+  "formula": "cosaNonTiDicono"
+ },
+ {
+  "titolo": "Short «prima / dopo»",
+  "piattaforma": "youtube",
+  "stato": "stabile",
+  "verificato": "2026-12-06",
+  "validoGiorni": 14,
+  "descrizione": "Formato che funziona da tempo: un cambiamento mostrato in pochi secondi, con una frase di spiegazione.",
+  "consiglio": "Il «dopo» va visto già nei primi 3 secondi, poi si torna al «prima».",
+  "formula": "primaDopo"
+ }
+]

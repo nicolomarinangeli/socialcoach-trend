@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""Raccoglie i trend da fonti gratuite e scrive docs/trend.json per l'app Social Coach.
+
+Fonti (solo librerie standard di Python):
+  - Google Trends Italia (RSS pubblico, senza chiave): argomenti di ricerca del giorno
+  - Hacker News (API pubblica, senza chiave): discussioni tech del giorno
+  - YouTube Data API (facoltativa: serve YOUTUBE_API_KEY): video più visti in Italia
+  - trend-curati.json: formati scelti a mano (per TikTok, Instagram e quello che non ha API)
+
+Se una fonte non risponde, si salta e le altre vanno avanti. Se TUTTE le fonti online falliscono,
+non si sovrascrive il file: l'app continua a vedere l'ultimo buono.
+"""
+import json, os, re, sys, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+
+QUI = os.path.dirname(os.path.abspath(__file__))
+USCITA = os.path.join(QUI, "docs", "trend.json")
+ORA = datetime.now(timezone.utc)
+MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto",
+        "settembre", "ottobre", "novembre", "dicembre"]
+
+# Argomenti su cui un consiglio di «cavalcare il trend» sarebbe di cattivo gusto.
+DELICATI = re.compile(
+    r"\b(mort[eoai]|morir|mori|lutto|funeral\w*|omicid\w*|strage|attentat\w*|guerra|bombard\w*|terremot\w*|"
+    r"alluvion\w*|incident\w*|suicid\w*|stupr\w*|violenz\w*|arrest\w*|uccis\w*|vittim\w*|tragedi\w*|"
+    r"killed|dies|dead|death|shooting|attack|war|murder|"
+    # politica: un profilo di lavoro non dovrebbe schierarsi per un argomento del giorno
+    r"meloni|schlein|salvini|governo|premier|elezion\w*|parlamento|senato|cremlino|putin|trump|zelensky|atreju|"
+    r"ministr\w*|partito|politic\w*|israele|gaza|hamas|ucraina|election|senate|congress)\b", re.I)
+
+
+def scarica(url, intestazioni=None, timeout=20):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 SocialCoachTrend", **(intestazioni or {})})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def iso(d):
+    return d.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def maiuscola(s):
+    return " ".join(w[:1].upper() + w[1:] for w in s.split(" "))
+
+
+def google_trends():
+    xml = scarica("https://trends.google.com/trending/rss?geo=IT")
+    ns = {"ht": "https://trends.google.com/trending/rss"}
+    voci = []
+    for it in ET.fromstring(xml).iter("item"):
+        titolo = (it.findtext("title") or "").strip()
+        if not titolo or DELICATI.search(titolo):
+            continue
+        t = (it.findtext("ht:approx_traffic", namespaces=ns) or "0").replace("+", "").replace(".", "").replace(",", "")
+        traffico = int(t) if t.isdigit() else 0
+        fonte = (it.findtext("ht:news_item/ht:news_item_source", namespaces=ns) or "").strip()
+        data = ORA
+        try:
+            data = parsedate_to_datetime(it.findtext("pubDate"))
+        except Exception:
+            pass
+        voci.append((traffico, titolo, fonte, data))
+    voci.sort(reverse=True)
+    out = []
+    for traffico, titolo, fonte, data in voci[:2]:
+        for p in ("x", "threads"):
+            out.append({
+                "titolo": maiuscola(titolo),
+                "piattaforma": p,
+                "stato": "alPicco" if traffico >= 5000 else "inSalita",
+                "aggiornato": iso(data),
+                "descrizione": f"Tra le ricerche più cercate in Italia oggi (oltre {traffico} ricerche)."
+                               + (f" Se ne parla su {fonte}." if fonte else ""),
+                "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema "
+                             "attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
+                "formula": "argomentoCaldo",
+                "fonte": "Google Trends Italia · oggi",
+                "validoOre": 36,
+            })
+    return out
+
+
+def hacker_news():
+    ids = json.loads(scarica("https://hacker-news.firebaseio.com/v0/topstories.json"))[:15]
+    storie = []
+    for i in ids:
+        try:
+            s = json.loads(scarica(f"https://hacker-news.firebaseio.com/v0/item/{i}.json", timeout=10))
+        except Exception:
+            continue
+        if s and s.get("type") == "story" and s.get("score", 0) >= 150 and not DELICATI.search(s.get("title", "")):
+            storie.append(s)
+    storie.sort(key=lambda s: s["score"], reverse=True)
+    out = []
+    for s in storie[:3]:
+        data = datetime.fromtimestamp(s.get("time", ORA.timestamp()), timezone.utc)
+        for p in ("x", "threads"):
+            out.append({
+                "titolo": s["title"][:90],
+                "piattaforma": p,
+                "stato": "alPicco" if s["score"] >= 500 else "inSalita",
+                "aggiornato": iso(data),
+                "descrizione": f"Una delle discussioni più votate oggi su Hacker News ({s['score']} punti, in inglese).",
+                "consiglio": "Non ripetere la notizia: scrivi cosa cambia per chi sviluppa o usa questi strumenti, "
+                             "con un'esperienza tua.",
+                "formula": "argomentoCaldo",
+                "fonte": "Hacker News · oggi",
+                "nicchie": ["sviluppoApp", "tech"],
+                "validoOre": 36,
+            })
+    return out
+
+
+def youtube():
+    chiave = os.environ.get("YOUTUBE_API_KEY")
+    if not chiave:
+        print("YouTube: chiave assente, salto.")
+        return []
+    q = urllib.parse.urlencode({"part": "snippet,statistics", "chart": "mostPopular", "regionCode": "IT",
+                                "maxResults": 8, "key": chiave})
+    voci = json.loads(scarica("https://www.googleapis.com/youtube/v3/videos?" + q)).get("items", [])
+    buoni = [v for v in voci if not DELICATI.search(v["snippet"]["title"])][:3]
+    if not buoni:
+        return []
+    elenco = "; ".join(f"«{v['snippet']['title'][:60]}» ({int(v.get('statistics', {}).get('viewCount', 0)):,} visualizzazioni)"
+                       .replace(",", ".") for v in buoni)
+    return [{
+        "titolo": "Come aprono i video più visti oggi su YouTube",
+        "piattaforma": "youtube",
+        "stato": "alPicco",
+        "aggiornato": iso(ORA),
+        "descrizione": "Tra i più visti in Italia adesso: " + elenco + ".",
+        "consiglio": "Guarda i primi 10 secondi di questi video: com'è fatto il gancio? Copia la struttura, non il contenuto.",
+        "formula": "consiglio",
+        "fonte": "YouTube Italia · oggi",
+        "validoOre": 36,
+    }]
+
+
+def curati():
+    with open(os.path.join(QUI, "trend-curati.json"), encoding="utf-8") as f:
+        voci = json.load(f)
+    out = []
+    for v in voci:
+        d = datetime.fromisoformat(v.pop("verificato")).replace(tzinfo=timezone.utc)
+        v["aggiornato"] = iso(d)
+        v["fonte"] = f"Scelto a mano il {d.day} {MESI[d.month - 1]}"
+        v.setdefault("validoOre", 24 * v.pop("validoGiorni", 14))
+        out.append(v)
+    return out
+
+
+def main():
+    online, ok = [], 0
+    for nome, f in (("Google Trends", google_trends), ("Hacker News", hacker_news), ("YouTube", youtube)):
+        try:
+            r = f()
+            print(f"{nome}: {len(r)} trend")
+            online += r
+            ok += 1 if r else 0
+        except Exception as e:
+            print(f"{nome}: errore, salto ({e})", file=sys.stderr)
+    if ok == 0:
+        print("Nessuna fonte online ha risposto: lascio il file com'è.", file=sys.stderr)
+        sys.exit(0)
+    tutti = online + curati()
+    with open(USCITA, "w", encoding="utf-8") as f:
+        json.dump({"generato": iso(ORA), "trend": tutti}, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(f"Scritti {len(tutti)} trend in {USCITA}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,12 +1,76 @@
 {
- "generato": "2026-12-06T15:10:59Z",
+ "generato": "2026-12-06T15:14:49Z",
  "trend": [
   {
+   "titolo": "Sorteggio Euro 2028",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su La Gazzetta dello Sport.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "finanza",
+    "professionista"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Sorteggio Euro 2028",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su La Gazzetta dello Sport.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "finanza",
+    "professionista"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Sorteggio Euro 2028",
+   "piattaforma": "tiktok",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su La Gazzetta dello Sport.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "finanza",
+    "professionista"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Sorteggio Euro 2028",
+   "piattaforma": "instagram",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-06T14:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su La Gazzetta dello Sport.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "finanza",
+    "professionista"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
    "titolo": "F1",
    "piattaforma": "x",
    "stato": "inSalita",
    "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 20000 ricerche). Se ne parla su La Gazzetta dello Sport.",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 50000 ricerche). Se ne parla su La Gazzetta dello Sport.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
@@ -21,7 +85,7 @@
    "piattaforma": "threads",
    "stato": "inSalita",
    "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 20000 ricerche). Se ne parla su La Gazzetta dello Sport.",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 50000 ricerche). Se ne parla su La Gazzetta dello Sport.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
@@ -36,7 +100,7 @@
    "piattaforma": "tiktok",
    "stato": "inSalita",
    "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 20000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su La Gazzetta dello Sport.",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 50000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su La Gazzetta dello Sport.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
@@ -51,7 +115,7 @@
    "piattaforma": "instagram",
    "stato": "inSalita",
    "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 20000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su La Gazzetta dello Sport.",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 50000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su La Gazzetta dello Sport.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
@@ -62,11 +126,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Multa",
+   "titolo": "Veronica Peparini",
    "piattaforma": "x",
    "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 1000 ricerche). Se ne parla su Folha de S.Paulo.",
+   "aggiornato": "2026-12-06T15:00:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su Movieplayer.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
@@ -77,11 +141,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Multa",
+   "titolo": "Veronica Peparini",
    "piattaforma": "threads",
    "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 1000 ricerche). Se ne parla su Folha de S.Paulo.",
+   "aggiornato": "2026-12-06T15:00:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su Movieplayer.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
@@ -92,11 +156,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Multa",
+   "titolo": "Veronica Peparini",
    "piattaforma": "tiktok",
    "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 1000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Folha de S.Paulo.",
+   "aggiornato": "2026-12-06T15:00:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Movieplayer.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
@@ -107,11 +171,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Multa",
+   "titolo": "Veronica Peparini",
    "piattaforma": "instagram",
    "stato": "inSalita",
-   "aggiornato": "2026-12-06T14:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 1000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Folha de S.Paulo.",
+   "aggiornato": "2026-12-06T15:00:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Movieplayer.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
@@ -122,11 +186,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Dichiarazione congiunta di Anthropic e OpenAI sui recenti progressi nel campo della…",
+   "titolo": "Dichiarazione congiunta di Anthropic e OpenAI sui recenti progressi nel campo della crittografia",
    "piattaforma": "x",
    "stato": "inSalita",
    "aggiornato": "2026-12-05T17:22:31Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (1172 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Joint statement from Anthropic and OpenAI on recent advances in cryptography» (tradotto in automatico).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (1174 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Joint statement from Anthropic and OpenAI on recent advances in cryptography» (tradotto in automatico).",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
@@ -139,11 +203,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Dichiarazione congiunta di Anthropic e OpenAI sui recenti progressi nel campo della…",
+   "titolo": "Dichiarazione congiunta di Anthropic e OpenAI sui recenti progressi nel campo della crittografia",
    "piattaforma": "threads",
    "stato": "inSalita",
    "aggiornato": "2026-12-05T17:22:31Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (1172 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Joint statement from Anthropic and OpenAI on recent advances in cryptography» (tradotto in automatico).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (1174 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Joint statement from Anthropic and OpenAI on recent advances in cryptography» (tradotto in automatico).",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
@@ -156,11 +220,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Mistral Vibe: l'agente di codifica per code base voluminose",
+   "titolo": "Atmosfera Mistral: l'agente di codifica per codebase voluminose",
    "piattaforma": "x",
    "stato": "inSalita",
    "aggiornato": "2026-12-05T15:38:36Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (453 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Mistral Vibe: The coding agent for chonky codebases» (tradotto in automatico).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (454 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Mistral Vibe: The coding agent for chonky codebases» (tradotto in automatico).",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
@@ -173,11 +237,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Mistral Vibe: l'agente di codifica per code base voluminose",
+   "titolo": "Atmosfera Mistral: l'agente di codifica per codebase voluminose",
    "piattaforma": "threads",
    "stato": "inSalita",
    "aggiornato": "2026-12-05T15:38:36Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (453 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Mistral Vibe: The coding agent for chonky codebases» (tradotto in automatico).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (454 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Mistral Vibe: The coding agent for chonky codebases» (tradotto in automatico).",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
@@ -194,7 +258,7 @@
    "piattaforma": "x",
    "stato": "inSalita",
    "aggiornato": "2026-12-06T00:06:28Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (422 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «The bitter lesson for agent memory» (tradotto in automatico).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (425 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «The bitter lesson for agent memory» (tradotto in automatico).",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
@@ -211,7 +275,7 @@
    "piattaforma": "threads",
    "stato": "inSalita",
    "aggiornato": "2026-12-06T00:06:28Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (422 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «The bitter lesson for agent memory» (tradotto in automatico).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (425 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «The bitter lesson for agent memory» (tradotto in automatico).",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
@@ -222,6 +286,17 @@
    ],
    "validoOre": 36,
    "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Come aprono i video più visti oggi su YouTube",
+   "piattaforma": "youtube",
+   "stato": "alPicco",
+   "aggiornato": "2026-12-06T15:14:49Z",
+   "descrizione": "Tra i più visti in Italia adesso: «Shiva - Acqua Santa (Official video)» (695.400 visualizzazioni); «Ho unito TUTTI gli INDIZI: ecco come andrà DAVVERO AVENGERS » (316.970 visualizzazioni); «GTA 6 Without Breaking Any Laws!» (22.830.906 visualizzazioni).",
+   "consiglio": "Guarda i primi 10 secondi di questi video: com'è fatto il gancio? Copia la struttura, non il contenuto.",
+   "formula": "consiglio",
+   "fonte": "YouTube Italia · oggi",
+   "validoOre": 36
   },
   {
    "titolo": "«Cosa non ti dicono di…»",

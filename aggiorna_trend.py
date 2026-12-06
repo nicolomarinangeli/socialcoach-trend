@@ -58,7 +58,32 @@ def maiuscola(s):
     return " ".join(w[:1].upper() + w[1:] for w in s.split(" "))
 
 
-TECH = re.compile(r"\b(app|iphone|ios|android|apple|google|openai|chatgpt|claude|anthropic|\bai\b|intelligenza artificiale|microsoft|meta|tesla|nvidia|samsung|software|chip|programm\w*|cyber\w*|hacker|starlink)\b", re.I)
+# Parole che legano un argomento del giorno a una o più nicchie (nomi di CategoriaNicchia nell'app).
+# Se nessuna parola corrisponde, l'argomento è «generica»: lo vede solo chi non ha una nicchia precisa.
+TEMI = [
+    (["sviluppoApp", "tech"], r"app|iphone|ios|android|apple|google|openai|chatgpt|claude|anthropic|\bai\b|intelligenza artificiale|"
+        r"microsoft|\bmeta\b|tesla|nvidia|samsung|software|chip|programm\w*|cyber\w*|hacker|starlink|robot|smartphone|algoritm\w*"),
+    (["fitness"], r"calcio|serie a|champions|gol|partita|allenator\w*|campionato|tennis|\bf1\b|formula 1|gp|motogp|basket|"
+        r"volley|olimpiad\w*|atlet\w*|maratona|palestra|sport|nba|juventus|inter|milan|napoli|lazio|roma|atalanta"),
+    (["musica", "creativo"], r"concert\w*|album|canzon\w*|cantant\w*|tour|sanremo|festival|band|brano|singolo|spettacol\w*|"
+        r"film|serie tv|attor\w*|attric\w*|tv|programma|conduttric\w*|conduttor\w*|netflix|teatro|X Factor|amici|rai"),
+    (["finanza", "professionista"], r"borsa|bitcoin|cripto\w*|inflazione|\bbce\b|tassi|mutuo|banca|azioni|inps|tasse|fisco|"
+        r"stipendi\w*|pension\w*|bonus|spread|euro|dollaro|economia"),
+    (["viaggi"], r"volo|voli|aeroporto|vacanz\w*|turismo|hotel|treni|sciopero|neve|meteo|maltempo|crociera|capodanno|ponte"),
+    (["cucina"], r"ricett\w*|cibo|ristorant\w*|chef|panettone|pandoro|cucina|pizza|vino|natale a tavola"),
+    (["moda", "bellezza", "negozio", "marketing"], r"black friday|cyber monday|saldi|sfilata|moda|outfit|regali di natale|shopping|offerte|sconti"),
+    (["formazione"], r"scuola|universit\w*|maturit\w*|esame|concorso|studenti|docent\w*|test di ammissione"),
+    (["casa"], r"casa|arredo|bollett\w*|ristrutturaz\w*|energia|affitt\w*|condomin\w*"),
+]
+
+
+def nicchie_per(testo):
+    t = testo.lower()
+    out = []
+    for nicchie, rx in TEMI:
+        if re.search(r"\b(?:" + rx.lower() + r")\b", t):
+            out += [n for n in nicchie if n not in out]
+    return out or ["generica"]
 
 
 def google_trends():
@@ -72,15 +97,18 @@ def google_trends():
         t = (it.findtext("ht:approx_traffic", namespaces=ns) or "0").replace("+", "").replace(".", "").replace(",", "")
         traffico = int(t) if t.isdigit() else 0
         fonte = (it.findtext("ht:news_item/ht:news_item_source", namespaces=ns) or "").strip()
+        notizie = " ".join((n.findtext("ht:news_item_title", namespaces=ns) or "") for n in it.findall("ht:news_item", ns))
         data = ORA
         try:
             data = parsedate_to_datetime(it.findtext("pubDate"))
         except Exception:
             pass
-        voci.append((traffico, titolo, fonte, data))
+        voci.append((traffico, titolo, fonte, data, nicchie_per(titolo + " " + notizie)))
     voci.sort(reverse=True)
     out = []
-    for traffico, titolo, fonte, data in voci[:2]:
+    # Fino a 6 argomenti con una nicchia riconosciuta e 2 generici, i più cercati di ciascun gruppo.
+    scelti = [v for v in voci if v[4] != ["generica"]][:6] + [v for v in voci if v[4] == ["generica"]][:2]
+    for traffico, titolo, fonte, data, nicchie in scelti:
         for p in ("x", "threads", "tiktok", "instagram"):
             spia = p in ("tiktok", "instagram")
             out.append({
@@ -98,7 +126,7 @@ def google_trends():
                 "validoOre": 36,
                 # Le ricerche generiche (tv, cronaca, sport) non c'entrano con un mestiere: le vede chi non ha
                 # una nicchia precisa. Quelle di tecnologia vanno a chi fa app e tech.
-                "nicchie": ["sviluppoApp", "tech"] if TECH.search(titolo) else ["generica"],
+                "nicchie": nicchie,
             })
     return out
 

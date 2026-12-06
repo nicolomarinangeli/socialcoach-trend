@@ -58,6 +58,9 @@ def maiuscola(s):
     return " ".join(w[:1].upper() + w[1:] for w in s.split(" "))
 
 
+TECH = re.compile(r"\b(app|iphone|ios|android|apple|google|openai|chatgpt|claude|anthropic|\bai\b|intelligenza artificiale|microsoft|meta|tesla|nvidia|samsung|software|chip|programm\w*|cyber\w*|hacker|starlink)\b", re.I)
+
+
 def google_trends():
     xml = scarica("https://trends.google.com/trending/rss?geo=IT")
     ns = {"ht": "https://trends.google.com/trending/rss"}
@@ -93,6 +96,9 @@ def google_trends():
                 "formula": "argomentoCaldo",
                 "fonte": "Google Trends Italia · oggi" + (" (spia per i social)" if spia else ""),
                 "validoOre": 36,
+                # Le ricerche generiche (tv, cronaca, sport) non c'entrano con un mestiere: le vede chi non ha
+                # una nicchia precisa. Quelle di tecnologia vanno a chi fa app e tech.
+                "nicchie": ["sviluppoApp", "tech"] if TECH.search(titolo) else ["generica"],
             })
     return out
 

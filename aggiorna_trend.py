@@ -151,7 +151,7 @@ HN_TEMI = [
 ]
 
 
-def taglia_titolo(t, n=90):
+def taglia_titolo(t, n=150):
     if len(t) <= n:
         return t
     return t[:n].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"

@@ -37,6 +37,19 @@ def scarica(url, intestazioni=None, timeout=20):
         return r.read()
 
 
+def traduci(testo):
+    """Inglese -> italiano con MyMemory (gratis, senza chiave). Se fallisce, None."""
+    try:
+        q = urllib.parse.urlencode({"q": testo[:450], "langpair": "en|it"})
+        r = json.loads(scarica("https://api.mymemory.translated.net/get?" + q, timeout=15))
+        t = (r.get("responseData") or {}).get("translatedText", "").strip()
+        if r.get("responseStatus") == 200 and t and "MYMEMORY" not in t.upper() and t.lower() != testo.lower():
+            return t
+    except Exception:
+        pass
+    return None
+
+
 def iso(d):
     return d.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -65,18 +78,20 @@ def google_trends():
     voci.sort(reverse=True)
     out = []
     for traffico, titolo, fonte, data in voci[:2]:
-        for p in ("x", "threads"):
+        for p in ("x", "threads", "tiktok", "instagram"):
+            spia = p in ("tiktok", "instagram")
             out.append({
                 "titolo": maiuscola(titolo),
                 "piattaforma": p,
                 "stato": "alPicco" if traffico >= 5000 else "inSalita",
                 "aggiornato": iso(data),
                 "descrizione": f"Tra le ricerche più cercate in Italia oggi (oltre {traffico} ricerche)."
+                               + (" Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso." if spia else "")
                                + (f" Se ne parla su {fonte}." if fonte else ""),
                 "consiglio": "Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema "
                              "attira le persone sbagliate. Il post pronto ha uno spazio [tra parentesi] per il collegamento.",
                 "formula": "argomentoCaldo",
-                "fonte": "Google Trends Italia · oggi",
+                "fonte": "Google Trends Italia · oggi" + (" (spia per i social)" if spia else ""),
                 "validoOre": 36,
             })
     return out
@@ -96,13 +111,16 @@ def hacker_news():
     out = []
     for s in storie[:3]:
         data = datetime.fromtimestamp(s.get("time", ORA.timestamp()), timezone.utc)
+        it = traduci(s["title"][:200])
         for p in ("x", "threads"):
             out.append({
-                "titolo": s["title"][:90],
+                "titolo": (it or s["title"])[:90],
+                **({} if it else {"lingua": "en"}),
                 "piattaforma": p,
                 "stato": "alPicco" if s["score"] >= 500 else "inSalita",
                 "aggiornato": iso(data),
-                "descrizione": f"Una delle discussioni più votate oggi su Hacker News ({s['score']} punti, in inglese).",
+                "descrizione": f"Una delle discussioni più votate oggi su Hacker News ({s['score']} punti)."
+                               + (f" Titolo originale: «{s['title'][:120]}» (tradotto in automatico)." if it else " Il titolo è in inglese."),
                 "consiglio": "Non ripetere la notizia: scrivi cosa cambia per chi sviluppa o usa questi strumenti, "
                              "con un'esperienza tua.",
                 "formula": "argomentoCaldo",

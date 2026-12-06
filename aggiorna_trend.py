@@ -39,14 +39,45 @@ def scarica(url, intestazioni=None, timeout=20):
         return r.read()
 
 
+COMUNI = {"the", "a", "an", "why", "how", "what", "who", "when", "is", "are", "do", "does", "can", "should", "i", "we", "my", "our",
+          "this", "that", "new", "show", "ask", "tell", "from", "in", "on", "to", "for", "when", "after", "before", "using", "one"}
+PREFISSI_HN = {"show hn": "Mostro su HN", "ask hn": "Domanda su HN", "tell hn": "Su HN"}
+
+
+def nomi_propri(testo):
+    """Nomi di prodotti e aziende dell'originale (Mistral, SwiftUI, GPT-5, iOS...): nella traduzione devono restare identici."""
+    nomi = []
+    inizio = True
+    primo = True
+    for parola in re.findall(r"[^\s]+", testo):
+        nudo = re.sub(r"(?:'s|’s)?[\W_]*$", "", re.sub(r"^[\W_]+", "", parola))
+        if nudo and (not inizio or (primo and nudo.lower() not in COMUNI and nudo[0].isupper())):
+            if (nudo[0].isupper() or any(c.isdigit() for c in nudo)
+                    or any(c.isupper() for c in nudo[1:])) and nudo.upper() not in ("HN", "I", "A"):
+                nomi.append(nudo)
+        primo = False
+        inizio = parola.endswith((":", ".", "?", "!", "—", "–"))
+    return nomi
+
+
 def traduci(testo):
-    """Inglese -> italiano con MyMemory (gratis, senza chiave). Se fallisce, None."""
+    """Inglese -> italiano con MyMemory (gratis, senza chiave). Se fallisce o storpia un nome proprio, None
+    (il titolo resta in inglese: meglio un titolo corretto in inglese che un nome sbagliato in italiano)."""
+    prefisso = ""
+    m = re.match(r"^(show|ask|tell) hn\s*:\s*", testo, re.I)
+    if m:
+        prefisso = PREFISSI_HN[m.group(1).lower() + " hn"] + ": "
+        testo = testo[m.end():]
     try:
         q = urllib.parse.urlencode({"q": testo[:450], "langpair": "en|it"})
         r = json.loads(scarica("https://api.mymemory.translated.net/get?" + q, timeout=15))
         t = (r.get("responseData") or {}).get("translatedText", "").strip()
         if r.get("responseStatus") == 200 and t and "MYMEMORY" not in t.upper() and t.lower() != testo.lower():
-            return t
+            mancanti = [n for n in nomi_propri(testo) if n not in t]
+            if mancanti:
+                print(f"Traduzione scartata, nomi storpiati {mancanti}: {t}")
+                return None
+            return prefisso + t
     except Exception:
         pass
     return None

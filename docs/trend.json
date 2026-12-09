@@ -1,160 +1,316 @@
 {
- "generato": "2026-12-08T22:23:12Z",
+ "generato": "2026-12-09T07:40:38Z",
  "trend": [
   {
-   "titolo": "Psg",
+   "titolo": "Anthropic",
    "piattaforma": "x",
    "stato": "inSalita",
-   "aggiornato": "2026-12-08T21:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su Le Monde.fr.",
+   "aggiornato": "2026-12-09T07:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su Reuters.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
    "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Psg",
-   "piattaforma": "threads",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-08T21:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su Le Monde.fr.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Psg",
-   "piattaforma": "tiktok",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-08T21:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Le Monde.fr.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Psg",
-   "piattaforma": "instagram",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-08T21:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Le Monde.fr.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Lotto Superenalotto",
-   "piattaforma": "x",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-08T22:00:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su SPES Academy.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Lotto Superenalotto",
-   "piattaforma": "threads",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-08T22:00:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su SPES Academy.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Lotto Superenalotto",
-   "piattaforma": "tiktok",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-08T22:00:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su SPES Academy.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Lotto Superenalotto",
-   "piattaforma": "instagram",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-08T22:00:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su SPES Academy.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Security Update Regarding HashiCorp CI Systems",
-   "lingua": "en",
-   "piattaforma": "x",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-08T12:57:15Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (730 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: tocca i dati degli utenti delle app e cosa si può chiedere o conservare. Il titolo è in inglese.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
-   "legame": "tocca i dati degli utenti delle app e cosa si può chiedere o conservare",
-   "formula": "argomentoCaldo",
-   "fonte": "Hacker News · oggi",
    "nicchie": [
     "sviluppoApp",
     "tech"
    ],
-   "validoOre": 36,
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Security Update Regarding HashiCorp CI Systems",
-   "lingua": "en",
+   "titolo": "Anthropic",
    "piattaforma": "threads",
    "stato": "inSalita",
-   "aggiornato": "2026-12-08T12:57:15Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (730 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: tocca i dati degli utenti delle app e cosa si può chiedere o conservare. Il titolo è in inglese.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
-   "legame": "tocca i dati degli utenti delle app e cosa si può chiedere o conservare",
+   "aggiornato": "2026-12-09T07:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su Reuters.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
-   "fonte": "Hacker News · oggi",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
    "nicchie": [
     "sviluppoApp",
     "tech"
    ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Anthropic",
+   "piattaforma": "tiktok",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T07:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Reuters.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
    "validoOre": 36,
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Anthropic",
+   "piattaforma": "instagram",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T07:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Reuters.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Tesla Autopilot",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T07:10:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 100 ricerche). Se ne parla su Law360.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Tesla Autopilot",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T07:10:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 100 ricerche). Se ne parla su Law360.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Tesla Autopilot",
+   "piattaforma": "tiktok",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T07:10:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 100 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Law360.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Tesla Autopilot",
+   "piattaforma": "instagram",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T07:10:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 100 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Law360.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Azioni Stellantis",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T06:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 100 ricerche). Se ne parla su MarketScreener Italia.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "finanza",
+    "professionista"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Azioni Stellantis",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T06:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 100 ricerche). Se ne parla su MarketScreener Italia.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "finanza",
+    "professionista"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Azioni Stellantis",
+   "piattaforma": "tiktok",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T06:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 100 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su MarketScreener Italia.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "finanza",
+    "professionista"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Azioni Stellantis",
+   "piattaforma": "instagram",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T06:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 100 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su MarketScreener Italia.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "finanza",
+    "professionista"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Estrazioni Lotto Superenalotto Oggi",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T07:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Se ne parla su Il Messaggero.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Estrazioni Lotto Superenalotto Oggi",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T07:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Se ne parla su Il Messaggero.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Estrazioni Lotto Superenalotto Oggi",
+   "piattaforma": "tiktok",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T07:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Il Messaggero.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Estrazioni Lotto Superenalotto Oggi",
+   "piattaforma": "instagram",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T07:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Il Messaggero.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Rifiuto",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T06:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su L'Eco di Bergamo.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Rifiuto",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T06:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su L'Eco di Bergamo.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Rifiuto",
+   "piattaforma": "tiktok",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T06:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su L'Eco di Bergamo.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Rifiuto",
+   "piattaforma": "instagram",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-09T06:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su L'Eco di Bergamo.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
    "ciclo": "Nuovo oggi"
   },
   {
@@ -163,8 +319,8 @@
    "piattaforma": "x",
    "stato": "inSalita",
    "aggiornato": "2026-12-08T14:48:53Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (544 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (828 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
+   "consiglio": "Sta crescendo rispetto a ieri: è un buon momento per pubblicare. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
@@ -173,7 +329,7 @@
     "tech"
    ],
    "validoOre": 36,
-   "ciclo": "Nuovo oggi"
+   "ciclo": "In crescita rispetto a ieri"
   },
   {
    "titolo": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
@@ -181,8 +337,8 @@
    "piattaforma": "threads",
    "stato": "inSalita",
    "aggiornato": "2026-12-08T14:48:53Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (544 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (828 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
+   "consiglio": "Sta crescendo rispetto a ieri: è un buon momento per pubblicare. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
@@ -191,7 +347,43 @@
     "tech"
    ],
    "validoOre": 36,
-   "ciclo": "Nuovo oggi"
+   "ciclo": "In crescita rispetto a ieri"
+  },
+  {
+   "titolo": "Security Update Regarding HashiCorp CI Systems",
+   "lingua": "en",
+   "piattaforma": "x",
+   "stato": "alPicco",
+   "aggiornato": "2026-12-08T12:57:15Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (776 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: tocca i dati degli utenti delle app e cosa si può chiedere o conservare. Il titolo è in inglese.",
+   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "legame": "tocca i dati degli utenti delle app e cosa si può chiedere o conservare",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36,
+   "ciclo": "In lista da 2 giorni"
+  },
+  {
+   "titolo": "Security Update Regarding HashiCorp CI Systems",
+   "lingua": "en",
+   "piattaforma": "threads",
+   "stato": "alPicco",
+   "aggiornato": "2026-12-08T12:57:15Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (776 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: tocca i dati degli utenti delle app e cosa si può chiedere o conservare. Il titolo è in inglese.",
+   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "legame": "tocca i dati degli utenti delle app e cosa si può chiedere o conservare",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36,
+   "ciclo": "In lista da 2 giorni"
   },
   {
    "titolo": "State of AI, 2026",
@@ -199,8 +391,8 @@
    "piattaforma": "x",
    "stato": "inSalita",
    "aggiornato": "2026-12-08T17:00:16Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (218 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (428 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
+   "consiglio": "Sta crescendo rispetto a ieri: è un buon momento per pubblicare. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
@@ -209,7 +401,7 @@
     "tech"
    ],
    "validoOre": 36,
-   "ciclo": "Nuovo oggi"
+   "ciclo": "In crescita rispetto a ieri"
   },
   {
    "titolo": "State of AI, 2026",
@@ -217,8 +409,8 @@
    "piattaforma": "threads",
    "stato": "inSalita",
    "aggiornato": "2026-12-08T17:00:16Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (218 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (428 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
+   "consiglio": "Sta crescendo rispetto a ieri: è un buon momento per pubblicare. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
@@ -227,14 +419,14 @@
     "tech"
    ],
    "validoOre": 36,
-   "ciclo": "Nuovo oggi"
+   "ciclo": "In crescita rispetto a ieri"
   },
   {
    "titolo": "Come aprono i video più visti oggi su YouTube",
    "piattaforma": "youtube",
    "stato": "alPicco",
-   "aggiornato": "2026-12-08T22:23:12Z",
-   "descrizione": "Tra i più visti in Italia adesso: «Shiva - Acqua Santa (Official video)» (1.150.308 visualizzazioni); «Harry Potter e la Pietra Filosofale | Trailer Finale | HBO M» (88.935 visualizzazioni); «Nessuno Crede che sto male su brookhaven roblox!» (154.821 visualizzazioni).",
+   "aggiornato": "2026-12-09T07:40:38Z",
+   "descrizione": "Tra i più visti in Italia adesso: «Shiva - Acqua Santa (Official video)» (1.180.645 visualizzazioni); «Harry Potter e la Pietra Filosofale | Trailer Finale | HBO M» (126.095 visualizzazioni); «DEVO RACCOGLIERE 1 Milione di CAROTE dal mio GIARDINO!! Quad» (115.821 visualizzazioni).",
    "consiglio": "Guarda i primi 10 secondi di questi video: com'è fatto il gancio? Copia la struttura, non il contenuto.",
    "formula": "consiglio",
    "fonte": "YouTube Italia · oggi",

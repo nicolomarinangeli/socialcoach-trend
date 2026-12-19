@@ -41,6 +41,9 @@
 "g:disney": {
 "2026-12-06": 200
 },
+"g:dune 3": {
+"2026-12-19": 1000
+},
 "g:dunith wellalage": {
 "2026-12-16": 5000
 },
@@ -73,6 +76,9 @@
 },
 "g:il futuro di luciano spalletti alla juventus è sotto esame prima della partita contro la sua ex squadra as roma tra crescenti pressioni.": {
 "2026-12-18": 200
+},
+"g:intelligenza artificiale": {
+"2026-12-19": 2000
 },
 "g:inter milan": {
 "2026-12-18": 500
@@ -142,6 +148,9 @@
 },
 "g:russia": {
 "2026-12-08": 500
+},
+"g:scene post credit doomsday": {
+"2026-12-19": 1000
 },
 "g:sci oggi in tv": {
 "2026-12-12": 200
@@ -355,9 +364,14 @@
 "2026-12-18": 461
 },
 "hn:50948647": {
-"2026-12-18": 319
+"2026-12-18": 319,
+"2026-12-19": 489
+},
+"hn:50953345": {
+"2026-12-19": 580
 },
 "hn:50953587": {
-"2026-12-18": 458
+"2026-12-18": 458,
+"2026-12-19": 617
 }
 }

@@ -11,11 +11,17 @@
 "g:azioni stellantis": {
 "2026-12-09": 100
 },
+"g:banconota": {
+"2026-12-20": 1000
+},
 "g:calendario f1 2027": {
 "2026-12-06": 100
 },
 "g:cantù - varese": {
 "2026-12-06": 200
+},
+"g:capodanno": {
+"2026-12-20": 1000
 },
 "g:casa bianca": {
 "2026-12-15": 100
@@ -83,6 +89,9 @@
 "g:giuseppe cruciani": {
 "2026-12-18": 1000
 },
+"g:global combat air programme": {
+"2026-12-20": 200
+},
 "g:il futuro di luciano spalletti alla juventus è sotto esame prima della partita contro la sua ex squadra as roma tra crescenti pressioni.": {
 "2026-12-18": 200
 },
@@ -94,6 +103,9 @@
 },
 "g:inter milan": {
 "2026-12-18": 500
+},
+"g:john stones": {
+"2026-12-20": 1000
 },
 "g:kelly piquet": {
 "2026-12-06": 200
@@ -412,13 +424,13 @@
 },
 "hn:50965083": {
 "2026-12-19": 1344,
-"2026-12-20": 2021
+"2026-12-20": 2470
 },
 "hn:50966598": {
 "2026-12-19": 1137,
-"2026-12-20": 1682
+"2026-12-20": 1923
 },
 "hn:50971112": {
-"2026-12-20": 393
+"2026-12-20": 791
 }
 }

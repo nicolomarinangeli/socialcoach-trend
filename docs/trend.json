@@ -1,76 +1,27 @@
 {
- "generato": "2026-12-23T21:55:41Z",
+ "generato": "2026-12-24T03:13:59Z",
  "trend": [
   {
-   "titolo": "Gucci Borsa Marmont",
+   "titolo": "Pino Piromalli",
    "piattaforma": "x",
    "stato": "inSalita",
-   "aggiornato": "2026-12-23T21:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su Corriere della Sera.",
+   "aggiornato": "2026-12-23T22:00:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 1000 ricerche). Se ne parla su la Repubblica.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
    "validoOre": 36,
    "nicchie": [
-    "finanza",
-    "professionista"
+    "generica"
    ],
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Gucci Borsa Marmont",
+   "titolo": "Pino Piromalli",
    "piattaforma": "threads",
    "stato": "inSalita",
-   "aggiornato": "2026-12-23T21:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su Corriere della Sera.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "finanza",
-    "professionista"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Gucci Borsa Marmont",
-   "piattaforma": "tiktok",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-23T21:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Corriere della Sera.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "finanza",
-    "professionista"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Gucci Borsa Marmont",
-   "piattaforma": "instagram",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-23T21:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Corriere della Sera.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "finanza",
-    "professionista"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Supercoppa Saudita",
-   "piattaforma": "x",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-23T21:40:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Se ne parla su Sky Sport.",
+   "aggiornato": "2026-12-23T22:00:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 1000 ricerche). Se ne parla su la Repubblica.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
@@ -81,11 +32,56 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Supercoppa Saudita",
+   "titolo": "Pino Piromalli",
+   "piattaforma": "tiktok",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-23T22:00:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 1000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su la Repubblica.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Pino Piromalli",
+   "piattaforma": "instagram",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-23T22:00:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 1000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su la Repubblica.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Mcdonald",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-24T00:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Se ne parla su Sporked.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Mcdonald",
    "piattaforma": "threads",
    "stato": "inSalita",
-   "aggiornato": "2026-12-23T21:40:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Se ne parla su Sky Sport.",
+   "aggiornato": "2026-12-24T00:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Se ne parla su Sporked.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
@@ -96,11 +92,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Supercoppa Saudita",
+   "titolo": "Mcdonald",
    "piattaforma": "tiktok",
    "stato": "inSalita",
-   "aggiornato": "2026-12-23T21:40:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Sky Sport.",
+   "aggiornato": "2026-12-24T00:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Sporked.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
@@ -111,11 +107,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Supercoppa Saudita",
+   "titolo": "Mcdonald",
    "piattaforma": "instagram",
    "stato": "inSalita",
-   "aggiornato": "2026-12-23T21:40:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Sky Sport.",
+   "aggiornato": "2026-12-24T00:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Sporked.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
@@ -126,71 +122,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Panariello",
+   "titolo": "Su HN: Anche OpenAI sta indebolendo i suoi modelli, nonostante Daybreak",
    "piattaforma": "x",
    "stato": "inSalita",
-   "aggiornato": "2026-12-23T21:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Se ne parla su Mediaset Infinity.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Panariello",
-   "piattaforma": "threads",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-23T21:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Se ne parla su Mediaset Infinity.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Panariello",
-   "piattaforma": "tiktok",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-23T21:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Mediaset Infinity.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Panariello",
-   "piattaforma": "instagram",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-23T21:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Mediaset Infinity.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Mostro su HN: Inferrax – Motore LLM 4.1 in Rust e Metal che esegue 95B MoE in 23 GiB",
-   "piattaforma": "x",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-23T13:43:24Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (284 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB» (tradotto in automatico).",
+   "aggiornato": "2026-12-23T19:26:21Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (473 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Tell HN: OpenAI is nerfing their models too, even with Daybreak» (tradotto in automatico).",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
@@ -203,13 +139,47 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Mostro su HN: Inferrax – Motore LLM 4.1 in Rust e Metal che esegue 95B MoE in 23 GiB",
+   "titolo": "Su HN: Anche OpenAI sta indebolendo i suoi modelli, nonostante Daybreak",
    "piattaforma": "threads",
    "stato": "inSalita",
-   "aggiornato": "2026-12-23T13:43:24Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (284 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB» (tradotto in automatico).",
+   "aggiornato": "2026-12-23T19:26:21Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (473 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Tell HN: OpenAI is nerfing their models too, even with Daybreak» (tradotto in automatico).",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36,
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Stiamo entrando nella singolarità del software",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-22T00:22:44Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (465 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app. Titolo originale: «We are entering the software singularity» (tradotto in automatico).",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "legame": "è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36,
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Stiamo entrando nella singolarità del software",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-22T00:22:44Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (465 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app. Titolo originale: «We are entering the software singularity» (tradotto in automatico).",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "legame": "è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
    "nicchie": [
@@ -225,8 +195,8 @@
    "piattaforma": "x",
    "stato": "inSalita",
    "aggiornato": "2026-12-23T17:46:50Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (250 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (362 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
+   "consiglio": "Sta crescendo rispetto a ieri: è un buon momento per pubblicare. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
@@ -235,7 +205,7 @@
     "tech"
    ],
    "validoOre": 36,
-   "ciclo": "Nuovo oggi"
+   "ciclo": "In crescita rispetto a ieri"
   },
   {
    "titolo": "Show HN: Tracking HN sentiment on AI labs and their models",
@@ -243,8 +213,8 @@
    "piattaforma": "threads",
    "stato": "inSalita",
    "aggiornato": "2026-12-23T17:46:50Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (250 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (362 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
+   "consiglio": "Sta crescendo rispetto a ieri: è un buon momento per pubblicare. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
@@ -253,50 +223,14 @@
     "tech"
    ],
    "validoOre": 36,
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Beating optimized CUDA with ordinary Rust",
-   "lingua": "en",
-   "piattaforma": "x",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-23T16:29:20Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (241 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app. Il titolo è in inglese.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
-   "legame": "è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app",
-   "formula": "argomentoCaldo",
-   "fonte": "Hacker News · oggi",
-   "nicchie": [
-    "sviluppoApp",
-    "tech"
-   ],
-   "validoOre": 36,
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Beating optimized CUDA with ordinary Rust",
-   "lingua": "en",
-   "piattaforma": "threads",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-23T16:29:20Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (241 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app. Il titolo è in inglese.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
-   "legame": "è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app",
-   "formula": "argomentoCaldo",
-   "fonte": "Hacker News · oggi",
-   "nicchie": [
-    "sviluppoApp",
-    "tech"
-   ],
-   "validoOre": 36,
-   "ciclo": "Nuovo oggi"
+   "ciclo": "In crescita rispetto a ieri"
   },
   {
    "titolo": "Come aprono i video più visti oggi su YouTube",
    "piattaforma": "youtube",
    "stato": "alPicco",
-   "aggiornato": "2026-12-23T21:55:41Z",
-   "descrizione": "Tra i più visti in Italia adesso: «NANCY COPPOLA TIENE O RIAVULE NCUORPE» (167.584 visualizzazioni); «The Legend of Zelda | Trailer Ufficiale» (668.113 visualizzazioni); «FREE FARM PASS! Already Have It? Get 3 FREE Crates!» (2.202.101 visualizzazioni).",
+   "aggiornato": "2026-12-24T03:13:59Z",
+   "descrizione": "Tra i più visti in Italia adesso: «NANCY COPPOLA TIENE O RIAVULE NCUORPE» (176.704 visualizzazioni); «The Legend of Zelda | Trailer Ufficiale» (815.130 visualizzazioni); «FREE FARM PASS! Already Have It? Get 3 FREE Crates!» (2.813.291 visualizzazioni).",
    "consiglio": "Guarda i primi 10 secondi di questi video: com'è fatto il gancio? Copia la struttura, non il contenuto.",
    "formula": "consiglio",
    "fonte": "YouTube Italia · oggi",

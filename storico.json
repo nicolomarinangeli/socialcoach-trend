@@ -11,6 +11,9 @@
 "g:banconota": {
 "2026-12-20": 1000
 },
+"g:bisio": {
+"2026-12-26": 1000
+},
 "g:capodanno": {
 "2026-12-20": 1000
 },
@@ -98,6 +101,9 @@
 "g:gucci borsa marmont": {
 "2026-12-23": 2000
 },
+"g:harry potter serie tv cast": {
+"2026-12-26": 5000
+},
 "g:il futuro di luciano spalletti alla juventus è sotto esame prima della partita contro la sua ex squadra as roma tra crescenti pressioni.": {
 "2026-12-18": 200
 },
@@ -160,6 +166,9 @@
 },
 "g:openai": {
 "2026-12-18": 500
+},
+"g:palinsesto tv": {
+"2026-12-26": 200
 },
 "g:panariello": {
 "2026-12-23": 500
@@ -261,6 +270,9 @@
 },
 "g:the space cinema": {
 "2026-12-25": 500
+},
+"g:tina cipollari": {
+"2026-12-26": 500
 },
 "g:tumore del pancreas": {
 "2026-12-24": 500
@@ -490,5 +502,14 @@
 },
 "hn:51053188": {
 "2026-12-26": 402
+},
+"hn:51058031": {
+"2026-12-26": 145
+},
+"hn:51062125": {
+"2026-12-26": 188
+},
+"hn:51062875": {
+"2026-12-26": 512
 }
 }

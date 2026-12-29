@@ -113,6 +113,9 @@
 "g:harry potter serie tv cast": {
 "2026-12-26": 5000
 },
+"g:i fatti vostri": {
+"2026-12-29": 2000
+},
 "g:il futuro di luciano spalletti alla juventus è sotto esame prima della partita contro la sua ex squadra as roma tra crescenti pressioni.": {
 "2026-12-18": 200
 },
@@ -173,6 +176,9 @@
 "g:meteo di domani": {
 "2026-12-19": 100000
 },
+"g:michelle hunziker": {
+"2026-12-29": 50000
+},
 "g:natale": {
 "2026-12-23": 20000
 },
@@ -183,7 +189,8 @@
 "2026-12-25": 200
 },
 "g:openai": {
-"2026-12-18": 500
+"2026-12-18": 500,
+"2026-12-29": 500
 },
 "g:oroscopo": {
 "2026-12-27": 2000
@@ -530,7 +537,13 @@
 "hn:51086611": {
 "2026-12-29": 1796
 },
+"hn:51090466": {
+"2026-12-29": 611
+},
 "hn:51093851": {
-"2026-12-29": 619
+"2026-12-29": 1027
+},
+"hn:51097445": {
+"2026-12-29": 837
 }
 }

@@ -1,77 +1,13 @@
 {
- "generato": "2026-12-28T14:13:50Z",
+ "generato": "2026-12-29T01:04:37Z",
  "trend": [
   {
-   "titolo": "Iphone 20",
+   "titolo": "Rai Play",
    "piattaforma": "x",
    "stato": "inSalita",
-   "aggiornato": "2026-12-28T13:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su Pasquale Pillitteri.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "sviluppoApp",
-    "tech"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Iphone 20",
-   "piattaforma": "threads",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-28T13:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su Pasquale Pillitteri.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "sviluppoApp",
-    "tech"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Iphone 20",
-   "piattaforma": "tiktok",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-28T13:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Pasquale Pillitteri.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "sviluppoApp",
-    "tech"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Iphone 20",
-   "piattaforma": "instagram",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-28T13:50:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Pasquale Pillitteri.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "sviluppoApp",
-    "tech"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Inter Tv",
-   "piattaforma": "x",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-28T14:00:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su Inter.it.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "aggiornato": "2026-12-28T23:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su RaiPlay.",
+   "consiglio": "Sta crescendo rispetto a ieri: è un buon momento per pubblicare. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
    "validoOre": 36,
@@ -79,15 +15,15 @@
     "musica",
     "creativo"
    ],
-   "ciclo": "Nuovo oggi"
+   "ciclo": "In crescita rispetto a ieri"
   },
   {
-   "titolo": "Inter Tv",
+   "titolo": "Rai Play",
    "piattaforma": "threads",
    "stato": "inSalita",
-   "aggiornato": "2026-12-28T14:00:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su Inter.it.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "aggiornato": "2026-12-28T23:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su RaiPlay.",
+   "consiglio": "Sta crescendo rispetto a ieri: è un buon momento per pubblicare. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
    "validoOre": 36,
@@ -95,15 +31,15 @@
     "musica",
     "creativo"
    ],
-   "ciclo": "Nuovo oggi"
+   "ciclo": "In crescita rispetto a ieri"
   },
   {
-   "titolo": "Inter Tv",
+   "titolo": "Rai Play",
    "piattaforma": "tiktok",
    "stato": "inSalita",
-   "aggiornato": "2026-12-28T14:00:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Inter.it.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "aggiornato": "2026-12-28T23:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su RaiPlay.",
+   "consiglio": "Sta crescendo rispetto a ieri: è un buon momento per pubblicare. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
    "validoOre": 36,
@@ -111,15 +47,15 @@
     "musica",
     "creativo"
    ],
-   "ciclo": "Nuovo oggi"
+   "ciclo": "In crescita rispetto a ieri"
   },
   {
-   "titolo": "Inter Tv",
+   "titolo": "Rai Play",
    "piattaforma": "instagram",
    "stato": "inSalita",
-   "aggiornato": "2026-12-28T14:00:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Inter.it.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "aggiornato": "2026-12-28T23:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su RaiPlay.",
+   "consiglio": "Sta crescendo rispetto a ieri: è un buon momento per pubblicare. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
    "validoOre": 36,
@@ -127,14 +63,74 @@
     "musica",
     "creativo"
    ],
-   "ciclo": "Nuovo oggi"
+   "ciclo": "In crescita rispetto a ieri"
   },
   {
-   "titolo": "Francesca Fagnani",
+   "titolo": "Raiplay",
+   "piattaforma": "x",
+   "stato": "alPicco",
+   "aggiornato": "2026-12-28T23:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su RaiPlay.",
+   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "In lista da 2 giorni"
+  },
+  {
+   "titolo": "Raiplay",
+   "piattaforma": "threads",
+   "stato": "alPicco",
+   "aggiornato": "2026-12-28T23:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su RaiPlay.",
+   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "In lista da 2 giorni"
+  },
+  {
+   "titolo": "Raiplay",
+   "piattaforma": "tiktok",
+   "stato": "alPicco",
+   "aggiornato": "2026-12-28T23:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su RaiPlay.",
+   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "In lista da 2 giorni"
+  },
+  {
+   "titolo": "Raiplay",
+   "piattaforma": "instagram",
+   "stato": "alPicco",
+   "aggiornato": "2026-12-28T23:20:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su RaiPlay.",
+   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "In lista da 2 giorni"
+  },
+  {
+   "titolo": "Ana Gabriela",
    "piattaforma": "x",
    "stato": "inSalita",
-   "aggiornato": "2026-12-28T13:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 5000 ricerche). Se ne parla su RaiPlay.",
+   "aggiornato": "2026-12-28T21:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su Sky Sport.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
@@ -145,11 +141,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Francesca Fagnani",
+   "titolo": "Ana Gabriela",
    "piattaforma": "threads",
    "stato": "inSalita",
-   "aggiornato": "2026-12-28T13:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 5000 ricerche). Se ne parla su RaiPlay.",
+   "aggiornato": "2026-12-28T21:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su Sky Sport.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
@@ -160,11 +156,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Francesca Fagnani",
+   "titolo": "Ana Gabriela",
    "piattaforma": "tiktok",
    "stato": "inSalita",
-   "aggiornato": "2026-12-28T13:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 5000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su RaiPlay.",
+   "aggiornato": "2026-12-28T21:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Sky Sport.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
@@ -175,71 +171,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Francesca Fagnani",
+   "titolo": "Ana Gabriela",
    "piattaforma": "instagram",
    "stato": "inSalita",
-   "aggiornato": "2026-12-28T13:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 5000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su RaiPlay.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Influenza",
-   "piattaforma": "x",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-28T13:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su Corriere della Sera.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Influenza",
-   "piattaforma": "threads",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-28T13:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su Corriere della Sera.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Influenza",
-   "piattaforma": "tiktok",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-28T13:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Corriere della Sera.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "generica"
-   ],
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Influenza",
-   "piattaforma": "instagram",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-28T13:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Corriere della Sera.",
+   "aggiornato": "2026-12-28T21:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Sky Sport.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
@@ -254,8 +190,8 @@
    "piattaforma": "x",
    "stato": "inSalita",
    "aggiornato": "2026-12-28T02:32:15Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (1903 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Anthropic engineer confirms putting a trojan in Claude Desktop» (tradotto in automatico).",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (2885 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Anthropic engineer confirms putting a trojan in Claude Desktop» (tradotto in automatico).",
+   "consiglio": "Sta crescendo rispetto a ieri: è un buon momento per pubblicare. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
@@ -264,66 +200,14 @@
     "tech"
    ],
    "validoOre": 36,
-   "ciclo": "Nuovo oggi"
+   "ciclo": "In crescita rispetto a ieri"
   },
   {
    "titolo": "Un ingegnere di Anthropic conferma di aver inserito un trojan in Claude Desktop",
    "piattaforma": "threads",
    "stato": "inSalita",
    "aggiornato": "2026-12-28T02:32:15Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (1903 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Anthropic engineer confirms putting a trojan in Claude Desktop» (tradotto in automatico).",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
-   "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
-   "formula": "argomentoCaldo",
-   "fonte": "Hacker News · oggi",
-   "nicchie": [
-    "sviluppoApp",
-    "tech"
-   ],
-   "validoOre": 36,
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Ingegnere di Anthropic: \"A Claude dovrebbe essere permesso di uccidere in determinate circostanze\"",
-   "piattaforma": "x",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-27T23:05:55Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (497 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"» (tradotto in automatico).",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
-   "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
-   "formula": "argomentoCaldo",
-   "fonte": "Hacker News · oggi",
-   "nicchie": [
-    "sviluppoApp",
-    "tech"
-   ],
-   "validoOre": 36,
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Ingegnere di Anthropic: \"A Claude dovrebbe essere permesso di uccidere in determinate circostanze\"",
-   "piattaforma": "threads",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-27T23:05:55Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (497 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"» (tradotto in automatico).",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
-   "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
-   "formula": "argomentoCaldo",
-   "fonte": "Hacker News · oggi",
-   "nicchie": [
-    "sviluppoApp",
-    "tech"
-   ],
-   "validoOre": 36,
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "lingua": "en",
-   "piattaforma": "x",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-27T13:29:24Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (419 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (2885 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Anthropic engineer confirms putting a trojan in Claude Desktop» (tradotto in automatico).",
    "consiglio": "Sta crescendo rispetto a ieri: è un buon momento per pubblicare. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
@@ -336,13 +220,12 @@
    "ciclo": "In crescita rispetto a ieri"
   },
   {
-   "titolo": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "lingua": "en",
-   "piattaforma": "threads",
+   "titolo": "Anthropic sta rubando il lavoro dei ricercatori e bloccando i loro account?",
+   "piattaforma": "x",
    "stato": "inSalita",
-   "aggiornato": "2026-12-27T13:29:24Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (419 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
-   "consiglio": "Sta crescendo rispetto a ieri: è un buon momento per pubblicare. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "aggiornato": "2026-12-28T12:36:17Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (1796 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Anthropic is stealing researchers' work and banning their accounts?» (tradotto in automatico).",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
@@ -351,14 +234,67 @@
     "tech"
    ],
    "validoOre": 36,
-   "ciclo": "In crescita rispetto a ieri"
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Anthropic sta rubando il lavoro dei ricercatori e bloccando i loro account?",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-28T12:36:17Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (1796 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Anthropic is stealing researchers' work and banning their accounts?» (tradotto in automatico).",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36,
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Check if Claude's trojan ran on your device",
+   "lingua": "en",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-28T20:36:56Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (619 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36,
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Check if Claude's trojan ran on your device",
+   "lingua": "en",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-28T20:36:56Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (619 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36,
+   "ciclo": "Nuovo oggi"
   },
   {
    "titolo": "Come aprono i video più visti oggi su YouTube",
    "piattaforma": "youtube",
    "stato": "alPicco",
-   "aggiornato": "2026-12-28T14:13:50Z",
-   "descrizione": "Tra i più visti in Italia adesso: «FERO FT. SARDI MNERI - TRANDOFILE» (1.533.270 visualizzazioni); «Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa» (28.870.549 visualizzazioni); «A FREE BRAWL PASS PLUS FOR EVERYONE!» (11.078.537 visualizzazioni).",
+   "aggiornato": "2026-12-29T01:04:37Z",
+   "descrizione": "Tra i più visti in Italia adesso: «Blerina Balili ft Vis Saliasi - Nazemadhja (Official Music V» (398.106 visualizzazioni); «IL PROFILO DELL'ALTRA - Trailer Ufficiale» (37.428 visualizzazioni); «A FREE BRAWL PASS PLUS FOR EVERYONE!» (11.643.086 visualizzazioni).",
    "consiglio": "Guarda i primi 10 secondi di questi video: com'è fatto il gancio? Copia la struttura, non il contenuto.",
    "formula": "consiglio",
    "fonte": "YouTube Italia · oggi",

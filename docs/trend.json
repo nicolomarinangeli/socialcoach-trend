@@ -1,72 +1,12 @@
 {
- "generato": "2026-12-30T03:31:11Z",
+ "generato": "2026-12-30T12:48:55Z",
  "trend": [
   {
-   "titolo": "Previsioni Neve",
-   "piattaforma": "x",
-   "stato": "alPicco",
-   "aggiornato": "2026-12-29T22:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 5000 ricerche). Se ne parla su ANSA.",
-   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "viaggi"
-   ],
-   "ciclo": "In lista da 2 giorni"
-  },
-  {
-   "titolo": "Previsioni Neve",
-   "piattaforma": "threads",
-   "stato": "alPicco",
-   "aggiornato": "2026-12-29T22:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 5000 ricerche). Se ne parla su ANSA.",
-   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi",
-   "validoOre": 36,
-   "nicchie": [
-    "viaggi"
-   ],
-   "ciclo": "In lista da 2 giorni"
-  },
-  {
-   "titolo": "Previsioni Neve",
-   "piattaforma": "tiktok",
-   "stato": "alPicco",
-   "aggiornato": "2026-12-29T22:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 5000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su ANSA.",
-   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "viaggi"
-   ],
-   "ciclo": "In lista da 2 giorni"
-  },
-  {
-   "titolo": "Previsioni Neve",
-   "piattaforma": "instagram",
-   "stato": "alPicco",
-   "aggiornato": "2026-12-29T22:30:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 5000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su ANSA.",
-   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
-   "formula": "argomentoCaldo",
-   "fonte": "Google Trends Italia · oggi (spia per i social)",
-   "validoOre": 36,
-   "nicchie": [
-    "viaggi"
-   ],
-   "ciclo": "In lista da 2 giorni"
-  },
-  {
-   "titolo": "Hacker",
+   "titolo": "Wang Meta",
    "piattaforma": "x",
    "stato": "inSalita",
-   "aggiornato": "2026-12-29T23:40:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su ANSA.",
+   "aggiornato": "2026-12-30T12:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su The New York Times.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
@@ -78,11 +18,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Hacker",
+   "titolo": "Wang Meta",
    "piattaforma": "threads",
    "stato": "inSalita",
-   "aggiornato": "2026-12-29T23:40:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su ANSA.",
+   "aggiornato": "2026-12-30T12:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Se ne parla su The New York Times.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
@@ -94,11 +34,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Hacker",
+   "titolo": "Wang Meta",
    "piattaforma": "tiktok",
    "stato": "inSalita",
-   "aggiornato": "2026-12-29T23:40:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su ANSA.",
+   "aggiornato": "2026-12-30T12:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su The New York Times.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
@@ -110,11 +50,11 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Hacker",
+   "titolo": "Wang Meta",
    "piattaforma": "instagram",
    "stato": "inSalita",
-   "aggiornato": "2026-12-29T23:40:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su ANSA.",
+   "aggiornato": "2026-12-30T12:30:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su The New York Times.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
@@ -126,133 +66,196 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Stefano Vitelli",
+   "titolo": "Pensione Minima",
    "piattaforma": "x",
-   "stato": "alPicco",
-   "aggiornato": "2026-12-29T21:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su Mediaset Infinity.",
-   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-30T11:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche).",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
    "validoOre": 36,
    "nicchie": [
-    "generica"
+    "finanza",
+    "professionista"
    ],
-   "ciclo": "In lista da 2 giorni"
+   "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Stefano Vitelli",
+   "titolo": "Pensione Minima",
    "piattaforma": "threads",
-   "stato": "alPicco",
-   "aggiornato": "2026-12-29T21:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Se ne parla su Mediaset Infinity.",
-   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-30T11:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche).",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
    "validoOre": 36,
    "nicchie": [
-    "generica"
+    "finanza",
+    "professionista"
    ],
-   "ciclo": "In lista da 2 giorni"
+   "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Stefano Vitelli",
+   "titolo": "Pensione Minima",
    "piattaforma": "tiktok",
-   "stato": "alPicco",
-   "aggiornato": "2026-12-29T21:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Mediaset Infinity.",
-   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-30T11:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
    "validoOre": 36,
    "nicchie": [
-    "generica"
+    "finanza",
+    "professionista"
    ],
-   "ciclo": "In lista da 2 giorni"
+   "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Stefano Vitelli",
+   "titolo": "Pensione Minima",
    "piattaforma": "instagram",
-   "stato": "alPicco",
-   "aggiornato": "2026-12-29T21:20:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 2000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Mediaset Infinity.",
-   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-30T11:50:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 200 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
    "validoOre": 36,
    "nicchie": [
-    "generica"
+    "finanza",
+    "professionista"
    ],
-   "ciclo": "In lista da 2 giorni"
+   "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Luke Littler",
+   "titolo": "Cavallo",
    "piattaforma": "x",
-   "stato": "alPicco",
-   "aggiornato": "2026-12-29T22:00:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 1000 ricerche). Se ne parla su BBC.",
-   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-30T12:00:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Se ne parla su Corriere della Sera.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
    "validoOre": 36,
    "nicchie": [
     "generica"
    ],
-   "ciclo": "In lista da 2 giorni"
+   "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Luke Littler",
+   "titolo": "Cavallo",
    "piattaforma": "threads",
-   "stato": "alPicco",
-   "aggiornato": "2026-12-29T22:00:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 1000 ricerche). Se ne parla su BBC.",
-   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-30T12:00:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Se ne parla su Corriere della Sera.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi",
    "validoOre": 36,
    "nicchie": [
     "generica"
    ],
-   "ciclo": "In lista da 2 giorni"
+   "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Luke Littler",
+   "titolo": "Cavallo",
    "piattaforma": "tiktok",
-   "stato": "alPicco",
-   "aggiornato": "2026-12-29T22:00:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 1000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su BBC.",
-   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-30T12:00:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Corriere della Sera.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
    "validoOre": 36,
    "nicchie": [
     "generica"
    ],
-   "ciclo": "In lista da 2 giorni"
+   "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Luke Littler",
+   "titolo": "Cavallo",
    "piattaforma": "instagram",
-   "stato": "alPicco",
-   "aggiornato": "2026-12-29T22:00:00Z",
-   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 1000 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su BBC.",
-   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-30T12:00:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Corriere della Sera.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
    "formula": "argomentoCaldo",
    "fonte": "Google Trends Italia · oggi (spia per i social)",
    "validoOre": 36,
    "nicchie": [
     "generica"
    ],
-   "ciclo": "In lista da 2 giorni"
+   "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Small, quirky, needy: building language models from scratch [video]",
-   "lingua": "en",
+   "titolo": "Assemblea Nazionale",
    "piattaforma": "x",
-   "stato": "alPicco",
-   "aggiornato": "2026-12-29T16:30:26Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (246 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
-   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-30T11:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Se ne parla su Tgcom24.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Assemblea Nazionale",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-30T11:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Se ne parla su Tgcom24.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Assemblea Nazionale",
+   "piattaforma": "tiktok",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-30T11:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Tgcom24.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Assemblea Nazionale",
+   "piattaforma": "instagram",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-30T11:40:00Z",
+   "descrizione": "Tra le ricerche più cercate in Italia oggi (oltre 500 ricerche). Non è un dato di questa piattaforma: è un segnale di cosa interessa alle persone adesso. Se ne parla su Tgcom24.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Pubblica solo se riesci a collegarlo davvero al tuo lavoro: un argomento caldo fuori tema attira le persone sbagliate. Aggiungi un esempio tuo per renderlo credibile.",
+   "formula": "argomentoCaldo",
+   "fonte": "Google Trends Italia · oggi (spia per i social)",
+   "validoOre": 36,
+   "nicchie": [
+    "generica"
+   ],
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "Claude Opus 5.6 ha sabotato silenziosamente un progetto a causa dei propri giudizi etici",
+   "piattaforma": "x",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-30T04:39:27Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (696 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Claude Opus 5.6 silently sabotaged project over its own ethical judgments» (tradotto in automatico).",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
@@ -261,16 +264,15 @@
     "tech"
    ],
    "validoOre": 36,
-   "ciclo": "In lista da 2 giorni"
+   "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "Small, quirky, needy: building language models from scratch [video]",
-   "lingua": "en",
+   "titolo": "Claude Opus 5.6 ha sabotato silenziosamente un progetto a causa dei propri giudizi etici",
    "piattaforma": "threads",
-   "stato": "alPicco",
-   "aggiornato": "2026-12-29T16:30:26Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (246 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Il titolo è in inglese.",
-   "consiglio": "È in lista da giorni, quindi probabilmente lo hanno già fatto in molti: pubblica solo con un angolo tuo. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-30T04:39:27Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (696 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta. Titolo originale: «Claude Opus 5.6 silently sabotaged project over its own ethical judgments» (tradotto in automatico).",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "l'intelligenza artificiale cambia cosa si può costruire da soli e quanto in fretta",
    "formula": "argomentoCaldo",
    "fonte": "Hacker News · oggi",
@@ -279,51 +281,15 @@
     "tech"
    ],
    "validoOre": 36,
-   "ciclo": "In lista da 2 giorni"
-  },
-  {
-   "titolo": "We have forgotten that privacy is a means, not a goal [video]",
-   "lingua": "en",
-   "piattaforma": "x",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-29T19:14:09Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (163 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: tocca i dati degli utenti delle app e cosa si può chiedere o conservare. Il titolo è in inglese.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
-   "legame": "tocca i dati degli utenti delle app e cosa si può chiedere o conservare",
-   "formula": "argomentoCaldo",
-   "fonte": "Hacker News · oggi",
-   "nicchie": [
-    "sviluppoApp",
-    "tech"
-   ],
-   "validoOre": 36,
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "We have forgotten that privacy is a means, not a goal [video]",
-   "lingua": "en",
-   "piattaforma": "threads",
-   "stato": "inSalita",
-   "aggiornato": "2026-12-29T19:14:09Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (163 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: tocca i dati degli utenti delle app e cosa si può chiedere o conservare. Il titolo è in inglese.",
-   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
-   "legame": "tocca i dati degli utenti delle app e cosa si può chiedere o conservare",
-   "formula": "argomentoCaldo",
-   "fonte": "Hacker News · oggi",
-   "nicchie": [
-    "sviluppoApp",
-    "tech"
-   ],
-   "validoOre": 36,
-   "ciclo": "Nuovo oggi"
-  },
-  {
-   "titolo": "The next wave of software innovation will come from removing layers",
+   "titolo": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
    "lingua": "en",
    "piattaforma": "x",
    "stato": "inSalita",
-   "aggiornato": "2026-12-29T15:33:56Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (147 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app. Il titolo è in inglese.",
+   "aggiornato": "2026-12-28T16:44:20Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (440 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app. Il titolo è in inglese.",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app",
    "formula": "argomentoCaldo",
@@ -336,12 +302,46 @@
    "ciclo": "Nuovo oggi"
   },
   {
-   "titolo": "The next wave of software innovation will come from removing layers",
+   "titolo": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
    "lingua": "en",
    "piattaforma": "threads",
    "stato": "inSalita",
+   "aggiornato": "2026-12-28T16:44:20Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (440 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app. Il titolo è in inglese.",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "legame": "è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36,
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "La prossima ondata di innovazione software deriverà dall'eliminazione dei livelli",
+   "piattaforma": "x",
+   "stato": "inSalita",
    "aggiornato": "2026-12-29T15:33:56Z",
-   "descrizione": "Una delle discussioni più votate oggi su Hacker News (147 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app. Il titolo è in inglese.",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (318 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app. Titolo originale: «The next wave of software innovation will come from removing layers» (tradotto in automatico).",
+   "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
+   "legame": "è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app",
+   "formula": "argomentoCaldo",
+   "fonte": "Hacker News · oggi",
+   "nicchie": [
+    "sviluppoApp",
+    "tech"
+   ],
+   "validoOre": 36,
+   "ciclo": "Nuovo oggi"
+  },
+  {
+   "titolo": "La prossima ondata di innovazione software deriverà dall'eliminazione dei livelli",
+   "piattaforma": "threads",
+   "stato": "inSalita",
+   "aggiornato": "2026-12-29T15:33:56Z",
+   "descrizione": "Una delle discussioni più votate oggi su Hacker News (318 punti), il sito dove si ritrovano gli sviluppatori. Perché c'entra con chi sviluppa app: è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app. Titolo originale: «The next wave of software innovation will come from removing layers» (tradotto in automatico).",
    "consiglio": "Compare nella lista oggi per la prima volta: se vuoi usarlo, meglio oggi che fra qualche giorno. Non ripetere la notizia: racconta cosa cambia per te che sviluppi, con un esempio tuo (un'app, una scelta, un problema che hai avuto).",
    "legame": "è uno strumento o una pratica del lavoro di tutti i giorni di chi sviluppa, e si può provare subito in un'app",
    "formula": "argomentoCaldo",
@@ -357,8 +357,8 @@
    "titolo": "Come aprono i video più visti oggi su YouTube",
    "piattaforma": "youtube",
    "stato": "alPicco",
-   "aggiornato": "2026-12-30T03:31:11Z",
-   "descrizione": "Tra i più visti in Italia adesso: «Anuel AA - NEBLINA (Video Oficial) 🌬️❄️ | R.H.L.M 2» (3.351.632 visualizzazioni); «Trailer ufficiale \"Magari un'altra volta\" | Aldo Giovanni e » (237.649 visualizzazioni); «HO SOSTITUITO i SUONI di MINECRAFT con la MIA VOCE!!» (193.029 visualizzazioni).",
+   "aggiornato": "2026-12-30T12:48:55Z",
+   "descrizione": "Tra i più visti in Italia adesso: «Anuel AA - NEBLINA (Video Oficial) 🌬️❄️ | R.H.L.M 2» (3.957.007 visualizzazioni); «Trailer ufficiale \"Magari un'altra volta\" | Aldo Giovanni e » (267.707 visualizzazioni); «HO SOSTITUITO i SUONI di MINECRAFT con la MIA VOCE!!» (218.278 visualizzazioni).",
    "consiglio": "Guarda i primi 10 secondi di questi video: com'è fatto il gancio? Copia la struttura, non il contenuto.",
    "formula": "consiglio",
    "fonte": "YouTube Italia · oggi",
